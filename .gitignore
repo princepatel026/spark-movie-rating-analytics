@@ -1,0 +1,17 @@
+# Personal report exports (excluded from public repo)
+Movie_Data_Analysis_Project_Report.docx
+Movie_Data_Analysis_Project_Report.pdf
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

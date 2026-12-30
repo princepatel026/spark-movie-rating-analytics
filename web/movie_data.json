@@ -1,0 +1,956 @@
+{
+  "annual_ratings": [
+    {
+      "year": "2018",
+      "ratings": "6418"
+    },
+    {
+      "year": "2017",
+      "ratings": "8199"
+    },
+    {
+      "year": "2016",
+      "ratings": "6702"
+    },
+    {
+      "year": "2015",
+      "ratings": "6616"
+    },
+    {
+      "year": "2014",
+      "ratings": "1439"
+    },
+    {
+      "year": "2013",
+      "ratings": "1664"
+    },
+    {
+      "year": "2012",
+      "ratings": "4657"
+    },
+    {
+      "year": "2011",
+      "ratings": "1690"
+    },
+    {
+      "year": "2010",
+      "ratings": "2301"
+    },
+    {
+      "year": "2009",
+      "ratings": "4163"
+    },
+    {
+      "year": "2008",
+      "ratings": "4348"
+    },
+    {
+      "year": "2007",
+      "ratings": "7111"
+    },
+    {
+      "year": "2006",
+      "ratings": "4059"
+    },
+    {
+      "year": "2005",
+      "ratings": "5818"
+    },
+    {
+      "year": "2004",
+      "ratings": "3274"
+    },
+    {
+      "year": "2003",
+      "ratings": "4014"
+    },
+    {
+      "year": "2002",
+      "ratings": "3478"
+    },
+    {
+      "year": "2001",
+      "ratings": "3922"
+    },
+    {
+      "year": "2000",
+      "ratings": "10061"
+    },
+    {
+      "year": "1999",
+      "ratings": "2439"
+    },
+    {
+      "year": "1998",
+      "ratings": "507"
+    },
+    {
+      "year": "1997",
+      "ratings": "1916"
+    },
+    {
+      "year": "1996",
+      "ratings": "6040"
+    }
+  ],
+  "distribution": [
+    {
+      "rating_bucket": "0.0-2.0",
+      "counts": "13523",
+      "percentage": "13.41088500138839"
+    },
+    {
+      "rating_bucket": "2.5-4.0",
+      "counts": "65551",
+      "percentage": "65.00753699075727"
+    },
+    {
+      "rating_bucket": ">4",
+      "counts": "21762",
+      "percentage": "21.58157800785434"
+    }
+  ],
+  "popular_movies": [
+    {
+      "title": "Forrest Gump (1994)",
+      "counts": "329"
+    },
+    {
+      "title": "Shawshank Redemption, The (1994)",
+      "counts": "317"
+    },
+    {
+      "title": "Pulp Fiction (1994)",
+      "counts": "307"
+    },
+    {
+      "title": "Silence of the Lambs, The (1991)",
+      "counts": "279"
+    },
+    {
+      "title": "Matrix, The (1999)",
+      "counts": "278"
+    },
+    {
+      "title": "Star Wars: Episode IV - A New Hope (1977)",
+      "counts": "251"
+    },
+    {
+      "title": "Jurassic Park (1993)",
+      "counts": "238"
+    },
+    {
+      "title": "Braveheart (1995)",
+      "counts": "237"
+    },
+    {
+      "title": "Terminator 2: Judgment Day (1991)",
+      "counts": "224"
+    },
+    {
+      "title": "Schindler's List (1993)",
+      "counts": "220"
+    }
+  ],
+  "highest_rated": [
+    {
+      "title": "Shawshank Redemption, The (1994)",
+      "avg_rating": "4.429022082",
+      "ranker": "1"
+    },
+    {
+      "title": "Lawrence of Arabia (1962)",
+      "avg_rating": "4.3",
+      "ranker": "2"
+    },
+    {
+      "title": "Godfather, The (1972)",
+      "avg_rating": "4.2890625",
+      "ranker": "3"
+    },
+    {
+      "title": "Fight Club (1999)",
+      "avg_rating": "4.27293578",
+      "ranker": "4"
+    },
+    {
+      "title": "Cool Hand Luke (1967)",
+      "avg_rating": "4.271929825",
+      "ranker": "5"
+    },
+    {
+      "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+      "avg_rating": "4.268041237",
+      "ranker": "6"
+    },
+    {
+      "title": "Rear Window (1954)",
+      "avg_rating": "4.261904762",
+      "ranker": "7"
+    },
+    {
+      "title": "Godfather: Part II, The (1974)",
+      "avg_rating": "4.259689922",
+      "ranker": "8"
+    },
+    {
+      "title": "Departed, The (2006)",
+      "avg_rating": "4.252336449",
+      "ranker": "9"
+    },
+    {
+      "title": "Goodfellas (1990)",
+      "avg_rating": "4.25",
+      "ranker": "10"
+    }
+  ],
+  "top_untagged": [
+    {
+      "Movie_title1": "Boondock Saints, The (2000)",
+      "avg_rank": "1",
+      "avg_rating": "4.2209",
+      "Movie_title2": "American Beauty (1999)",
+      "count_rank": "1",
+      "counts": "204"
+    },
+    {
+      "Movie_title1": "Brazil (1985)",
+      "avg_rank": "2",
+      "avg_rating": "4.178",
+      "Movie_title2": "Ace Ventura: Pet Detective (1994)",
+      "count_rank": "2",
+      "counts": "161"
+    },
+    {
+      "Movie_title1": "Cinema Paradiso (Nuovo cinema Paradiso) (1989)",
+      "avg_rank": "3",
+      "avg_rating": "4.1618",
+      "Movie_title2": "Mask, The (1994)",
+      "count_rank": "3",
+      "counts": "157"
+    },
+    {
+      "Movie_title1": "Snatch (2000)",
+      "avg_rank": "4",
+      "avg_rating": "4.1559",
+      "Movie_title2": "Die Hard (1988)",
+      "count_rank": "4",
+      "counts": "145"
+    },
+    {
+      "Movie_title1": "For a Few Dollars More (Per qualche dollaro in pi\u00f9) (1965)",
+      "avg_rank": "5",
+      "avg_rating": "4.1515",
+      "Movie_title2": "Die Hard: With a Vengeance (1995)",
+      "count_rank": "5",
+      "counts": "144"
+    },
+    {
+      "Movie_title1": "Lives of Others, The (Das leben der Anderen) (2006)",
+      "avg_rank": "6",
+      "avg_rating": "4.1176",
+      "Movie_title2": "Groundhog Day (1993)",
+      "count_rank": "6",
+      "counts": "143"
+    },
+    {
+      "Movie_title1": "Toy Story 3 (2010)",
+      "avg_rank": "7",
+      "avg_rating": "4.1091",
+      "Movie_title2": "Dumb & Dumber (Dumb and Dumber) (1994)",
+      "count_rank": "7",
+      "counts": "133"
+    },
+    {
+      "Movie_title1": "Boogie Nights (1997)",
+      "avg_rank": "8",
+      "avg_rating": "4.0769",
+      "Movie_title2": "Monsters, Inc. (2001)",
+      "count_rank": "8",
+      "counts": "132"
+    },
+    {
+      "Movie_title1": "Boogie Nights (1997)",
+      "avg_rank": "8",
+      "avg_rating": "4.0769",
+      "Movie_title2": "GoldenEye (1995)",
+      "count_rank": "8",
+      "counts": "132"
+    },
+    {
+      "Movie_title1": "American Beauty (1999)",
+      "avg_rank": "9",
+      "avg_rating": "4.0564",
+      "Movie_title2": "Austin Powers: The Spy Who Shagged Me (1999)",
+      "count_rank": "9",
+      "counts": "121"
+    },
+    {
+      "Movie_title1": "Lock, Stock & Two Smoking Barrels (1998)",
+      "avg_rank": "10",
+      "avg_rating": "4.0522",
+      "Movie_title2": "Willy Wonka & the Chocolate Factory (1971)",
+      "count_rank": "10",
+      "counts": "119"
+    }
+  ],
+  "tagged_not_rated": [
+    {
+      "title": "Browning Version, The (1951)"
+    },
+    {
+      "title": "Call Northside 777 (1948)"
+    },
+    {
+      "title": "Chalet Girl (2011)"
+    },
+    {
+      "title": "Chosen, The (1981)"
+    },
+    {
+      "title": "Color of Paradise, The (Rang-e khoda) (1999)"
+    },
+    {
+      "title": "For All Mankind (1989)"
+    },
+    {
+      "title": "I Know Where I'm Going! (1945)"
+    },
+    {
+      "title": "In the Realms of the Unreal (2004)"
+    },
+    {
+      "title": "Innocents, The (1961)"
+    },
+    {
+      "title": "Mutiny on the Bounty (1962)"
+    },
+    {
+      "title": "Niagara (1953)"
+    },
+    {
+      "title": "Parallax View, The (1974)"
+    },
+    {
+      "title": "Proof (1991)"
+    },
+    {
+      "title": "Road Home, The (Wo de fu qin mu qin) (1999)"
+    },
+    {
+      "title": "Roaring Twenties, The (1939)"
+    },
+    {
+      "title": "Scrooge (1970)"
+    },
+    {
+      "title": "This Gun for Hire (1942)"
+    },
+    {
+      "title": "Twentieth Century (1934)"
+    }
+  ],
+  "users_tagged_not_rate": [
+    {
+      "userId": "474"
+    },
+    {
+      "userId": "318"
+    },
+    {
+      "userId": "543"
+    },
+    {
+      "userId": "288"
+    }
+  ],
+  "genre_per_rating": [
+    {
+      "rating": "5.0",
+      "most_frequent_genre": "Drama"
+    },
+    {
+      "rating": "4.5",
+      "most_frequent_genre": "Drama"
+    },
+    {
+      "rating": "4.0",
+      "most_frequent_genre": "Drama"
+    },
+    {
+      "rating": "3.5",
+      "most_frequent_genre": "Comedy"
+    },
+    {
+      "rating": "3.0",
+      "most_frequent_genre": "Comedy"
+    },
+    {
+      "rating": "2.5",
+      "most_frequent_genre": "Comedy"
+    },
+    {
+      "rating": "2.0",
+      "most_frequent_genre": "Comedy"
+    },
+    {
+      "rating": "1.5",
+      "most_frequent_genre": "Comedy"
+    },
+    {
+      "rating": "1.0",
+      "most_frequent_genre": "Comedy"
+    },
+    {
+      "rating": "0.5",
+      "most_frequent_genre": "Comedy"
+    }
+  ],
+  "mllib_recommendations": [
+    {
+      "userId": "1",
+      "title": "Antonia's Line (Antonia) (1995)",
+      "genres": "Comedy|Drama",
+      "predicted_score": "7.02"
+    },
+    {
+      "userId": "1",
+      "title": "Pollyanna (1960)",
+      "genres": "Children|Comedy|Drama",
+      "predicted_score": "6.6"
+    },
+    {
+      "userId": "1",
+      "title": "Hamlet (1996)",
+      "genres": "Crime|Drama|Romance",
+      "predicted_score": "6.47"
+    },
+    {
+      "userId": "1",
+      "title": "Seventh Seal, The (Sjunde inseglet, Det) (1957)",
+      "genres": "Drama",
+      "predicted_score": "6.32"
+    },
+    {
+      "userId": "1",
+      "title": "Harvey (1950)",
+      "genres": "Comedy|Fantasy",
+      "predicted_score": "6.3"
+    },
+    {
+      "userId": "2",
+      "title": "Affair to Remember, An (1957)",
+      "genres": "Drama|Romance",
+      "predicted_score": "7.4"
+    },
+    {
+      "userId": "2",
+      "title": "Bandits (2001)",
+      "genres": "Comedy|Crime|Romance",
+      "predicted_score": "6.96"
+    },
+    {
+      "userId": "2",
+      "title": "Peggy Sue Got Married (1986)",
+      "genres": "Comedy|Drama",
+      "predicted_score": "6.8"
+    },
+    {
+      "userId": "2",
+      "title": "Moana (2016)",
+      "genres": "Adventure|Animation|Children|Comedy|Fantasy",
+      "predicted_score": "6.5"
+    },
+    {
+      "userId": "2",
+      "title": "Love Me If You Dare (Jeux d'enfants) (2003)",
+      "genres": "Drama|Romance",
+      "predicted_score": "6.49"
+    },
+    {
+      "userId": "3",
+      "title": "Land of the Dead (2005)",
+      "genres": "Action|Horror|Thriller",
+      "predicted_score": "6.99"
+    },
+    {
+      "userId": "3",
+      "title": "Barcelona (1994)",
+      "genres": "Comedy|Romance",
+      "predicted_score": "6.52"
+    },
+    {
+      "userId": "3",
+      "title": "Titanic (1953)",
+      "genres": "Action|Drama",
+      "predicted_score": "5.87"
+    },
+    {
+      "userId": "3",
+      "title": "Johnny English (2003)",
+      "genres": "Action|Comedy|Thriller",
+      "predicted_score": "5.56"
+    },
+    {
+      "userId": "3",
+      "title": "Louis C.K.: Shameless (2007)",
+      "genres": "Comedy",
+      "predicted_score": "5.52"
+    },
+    {
+      "userId": "4",
+      "title": "Lord of Illusions (1995)",
+      "genres": "Horror",
+      "predicted_score": "7.74"
+    },
+    {
+      "userId": "4",
+      "title": "Grand Illusion (La grande illusion) (1937)",
+      "genres": "Drama|War",
+      "predicted_score": "7.64"
+    },
+    {
+      "userId": "4",
+      "title": "Reign Over Me (2007)",
+      "genres": "Drama",
+      "predicted_score": "7.57"
+    },
+    {
+      "userId": "4",
+      "title": "Caveman (1981)",
+      "genres": "Comedy",
+      "predicted_score": "7.54"
+    },
+    {
+      "userId": "4",
+      "title": "Tale of Two Sisters, A (Janghwa, Hongryeon) (2003)",
+      "genres": "Drama|Horror|Mystery|Thriller",
+      "predicted_score": "7.4"
+    },
+    {
+      "userId": "5",
+      "title": "Pet Sematary (1989)",
+      "genres": "Horror",
+      "predicted_score": "9.8"
+    },
+    {
+      "userId": "5",
+      "title": "Don't Be a Menace to South Central While Drinking Your Juice in the Hood (1996)",
+      "genres": "Comedy|Crime",
+      "predicted_score": "9.66"
+    },
+    {
+      "userId": "5",
+      "title": "How to Make an American Quilt (1995)",
+      "genres": "Drama|Romance",
+      "predicted_score": "9.65"
+    },
+    {
+      "userId": "5",
+      "title": "Bug (2007)",
+      "genres": "Drama|Horror|Thriller",
+      "predicted_score": "9.39"
+    },
+    {
+      "userId": "5",
+      "title": "Angels and Insects (1995)",
+      "genres": "Drama|Romance",
+      "predicted_score": "9.38"
+    },
+    {
+      "userId": "6",
+      "title": "How the Grinch Stole Christmas! (1966)",
+      "genres": "Animation|Comedy|Fantasy|Musical",
+      "predicted_score": "7.76"
+    },
+    {
+      "userId": "6",
+      "title": "Affair to Remember, An (1957)",
+      "genres": "Drama|Romance",
+      "predicted_score": "7.18"
+    },
+    {
+      "userId": "6",
+      "title": "Finding Dory (2016)",
+      "genres": "Adventure|Animation|Comedy",
+      "predicted_score": "6.98"
+    },
+    {
+      "userId": "6",
+      "title": "Just Go with It (2011)",
+      "genres": "Comedy|Romance",
+      "predicted_score": "6.77"
+    },
+    {
+      "userId": "6",
+      "title": "Sophie's Choice (1982)",
+      "genres": "Drama",
+      "predicted_score": "6.68"
+    },
+    {
+      "userId": "7",
+      "title": "Shampoo (1975)",
+      "genres": "Comedy|Drama|Romance",
+      "predicted_score": "10.44"
+    },
+    {
+      "userId": "7",
+      "title": "Hangover Part II, The (2011)",
+      "genres": "Comedy",
+      "predicted_score": "10.16"
+    },
+    {
+      "userId": "7",
+      "title": "Bad Lieutenant (1992)",
+      "genres": "Crime|Drama",
+      "predicted_score": "9.93"
+    },
+    {
+      "userId": "7",
+      "title": "Bridge to Terabithia (2007)",
+      "genres": "Adventure|Children|Fantasy",
+      "predicted_score": "9.38"
+    },
+    {
+      "userId": "7",
+      "title": "Meatballs Part II (1984)",
+      "genres": "Comedy",
+      "predicted_score": "9.26"
+    },
+    {
+      "userId": "8",
+      "title": "Buffalo '66 (a.k.a. Buffalo 66) (1998)",
+      "genres": "Drama|Romance",
+      "predicted_score": "8.58"
+    },
+    {
+      "userId": "8",
+      "title": "Shattered Glass (2003)",
+      "genres": "Crime|Drama",
+      "predicted_score": "7.96"
+    },
+    {
+      "userId": "8",
+      "title": "Burnt by the Sun (Utomlyonnye solntsem) (1994)",
+      "genres": "Drama",
+      "predicted_score": "7.96"
+    },
+    {
+      "userId": "8",
+      "title": "Man Bites Dog (C'est arriv\u00e9 pr\u00e8s de chez vous) (1992)",
+      "genres": "Comedy|Crime|Drama|Thriller",
+      "predicted_score": "7.78"
+    },
+    {
+      "userId": "8",
+      "title": "Persuasion (1995)",
+      "genres": "Drama|Romance",
+      "predicted_score": "7.64"
+    },
+    {
+      "userId": "9",
+      "title": "Jackass Number Two (2006)",
+      "genres": "Comedy|Documentary",
+      "predicted_score": "8.06"
+    },
+    {
+      "userId": "9",
+      "title": "Wet Hot American Summer (2001)",
+      "genres": "Comedy",
+      "predicted_score": "7.39"
+    },
+    {
+      "userId": "9",
+      "title": "Chariots of Fire (1981)",
+      "genres": "Drama",
+      "predicted_score": "7.35"
+    },
+    {
+      "userId": "9",
+      "title": "Easy Money (1983)",
+      "genres": "Comedy",
+      "predicted_score": "7.28"
+    },
+    {
+      "userId": "9",
+      "title": "Buffalo '66 (a.k.a. Buffalo 66) (1998)",
+      "genres": "Drama|Romance",
+      "predicted_score": "7.26"
+    },
+    {
+      "userId": "10",
+      "title": "Slackers (2002)",
+      "genres": "Comedy",
+      "predicted_score": "6.78"
+    },
+    {
+      "userId": "10",
+      "title": "Big Kahuna, The (2000)",
+      "genres": "Comedy|Drama",
+      "predicted_score": "6.52"
+    },
+    {
+      "userId": "10",
+      "title": "Boondock Saints II: All Saints Day, The (2009)",
+      "genres": "Action|Crime|Drama|Thriller",
+      "predicted_score": "6.47"
+    },
+    {
+      "userId": "10",
+      "title": "Nutty Professor, The (1963)",
+      "genres": "Comedy|Sci-Fi",
+      "predicted_score": "6.39"
+    },
+    {
+      "userId": "10",
+      "title": "Never Cry Wolf (1983)",
+      "genres": "Adventure|Drama",
+      "predicted_score": "6.35"
+    }
+  ],
+  "ratings_ratios": [
+    {
+      "ratings_per_user": "165.3",
+      "ratings_per_movie": "10.37"
+    }
+  ],
+  "tags_ratios": [
+    {
+      "tags_per_movie": "2.34",
+      "tags_per_user": "63.5",
+      "Comparison": "tags_per_user is higher"
+    }
+  ],
+  "top_tags_genre": [
+    {
+      "genres": "Western",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "War",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Thriller",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Sci-Fi|Thriller|IMAX",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Sci-Fi|Thriller",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Sci-Fi|IMAX",
+      "most_frequent_tag": "sci-fi"
+    },
+    {
+      "genres": "Sci-Fi|IMAX",
+      "most_frequent_tag": "time-travel"
+    },
+    {
+      "genres": "Sci-Fi",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Romance|Western",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Romance|War",
+      "most_frequent_tag": "Hemingway"
+    },
+    {
+      "genres": "Romance|Thriller",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Romance|Sci-Fi|Thriller",
+      "most_frequent_tag": "atmospheric"
+    },
+    {
+      "genres": "Romance|Sci-Fi|Thriller",
+      "most_frequent_tag": "artistic"
+    },
+    {
+      "genres": "Romance|Sci-Fi|Thriller",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Romance|Sci-Fi|Thriller",
+      "most_frequent_tag": "existentialism"
+    },
+    {
+      "genres": "Romance|Sci-Fi|Thriller",
+      "most_frequent_tag": "artsy"
+    },
+    {
+      "genres": "Romance|Sci-Fi|Thriller",
+      "most_frequent_tag": "dreamlike"
+    },
+    {
+      "genres": "Romance|Sci-Fi|Thriller",
+      "most_frequent_tag": "Beautiful"
+    },
+    {
+      "genres": "Romance|Sci-Fi",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Romance",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Mystery|Thriller",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Mystery|Sci-Fi|Thriller|IMAX",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Mystery|Sci-Fi|Thriller",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Mystery|Sci-Fi",
+      "most_frequent_tag": ""
+    },
+    {
+      "genres": "Mystery|Romance|Thriller",
+      "most_frequent_tag": "music"
+    }
+  ],
+  "nosql_sample": [
+    {
+      "_id": 1,
+      "title": "Toy Story (1995)",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Children",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "userId": 336,
+          "tag": "pixar",
+          "timestamp": 1139045764
+        },
+        {
+          "userId": 474,
+          "tag": "pixar",
+          "timestamp": 1137206825
+        },
+        {
+          "userId": 567,
+          "tag": "fun",
+          "timestamp": 1525286013
+        }
+      ],
+      "rating_stats": {
+        "count": 215,
+        "avg_rating": 3.92
+      }
+    },
+    {
+      "_id": 2,
+      "title": "Jumanji (1995)",
+      "genres": [
+        "Adventure",
+        "Children",
+        "Fantasy"
+      ],
+      "tags": [
+        {
+          "userId": 62,
+          "tag": "fantasy",
+          "timestamp": 1528843929
+        },
+        {
+          "userId": 62,
+          "tag": "magic board game",
+          "timestamp": 1528843932
+        },
+        {
+          "userId": 62,
+          "tag": "Robin Williams",
+          "timestamp": 1528843907
+        },
+        {
+          "userId": 474,
+          "tag": "game",
+          "timestamp": 1137375552
+        }
+      ],
+      "rating_stats": {
+        "count": 110,
+        "avg_rating": 3.43
+      }
+    },
+    {
+      "_id": 3,
+      "title": "Grumpier Old Men (1995)",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "tags": [
+        {
+          "userId": 289,
+          "tag": "moldy",
+          "timestamp": 1143424860
+        },
+        {
+          "userId": 289,
+          "tag": "old",
+          "timestamp": 1143424860
+        }
+      ],
+      "rating_stats": {
+        "count": 52,
+        "avg_rating": 3.26
+      }
+    },
+    {
+      "_id": 4,
+      "title": "Waiting to Exhale (1995)",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "tags": [],
+      "rating_stats": {
+        "count": 7,
+        "avg_rating": 2.36
+      }
+    },
+    {
+      "_id": 5,
+      "title": "Father of the Bride Part II (1995)",
+      "genres": [
+        "Comedy"
+      ],
+      "tags": [
+        {
+          "userId": 474,
+          "tag": "pregnancy",
+          "timestamp": 1137373903
+        },
+        {
+          "userId": 474,
+          "tag": "remake",
+          "timestamp": 1137373903
+        }
+      ],
+      "rating_stats": {
+        "count": 49,
+        "avg_rating": 3.07
+      }
+    }
+  ]
+}

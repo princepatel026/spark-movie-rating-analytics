@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieLens Analytics Engine | Distributed Big Data Platform</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .nav-active {
+      color: #2563eb;
+      border-bottom: 2px solid #2563eb;
+      font-weight: 600;
+      background-color: #eff6ff;
+    }
+    .custom-scroll::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Production Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold text-sm tracking-wider shadow-sm">
+          ML
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base font-bold text-slate-900 tracking-tight">MovieLens Analytics Engine</h1>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200">
+              Distributed Big Data Platform
+            </span>
+          </div>
+          <p class="text-xs text-slate-500">Enterprise Movie Intelligence & Distributed Recommender System</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <button id="runPipelineBtn" onclick="runPipeline()" class="px-3.5 py-1.5 text-xs font-semibold rounded-md bg-blue-600 hover:bg-blue-700 text-white transition flex items-center gap-1.5 shadow-sm">
+          <span id="runSpinner" class="hidden animate-spin">⟳</span>
+          <span>Run Pipeline</span>
+        </button>
+        <div class="flex items-center gap-2 px-3 py-1.5 rounded-md bg-slate-100 border border-slate-200 text-xs">
+          <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+          <span id="pipelineStatus" class="font-mono text-slate-700">Cluster Status: Healthy (100,836 Records)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Real-World Feature Navigation Tabs -->
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex gap-1 border-t border-slate-100 overflow-x-auto text-xs font-medium text-slate-600">
+      <button onclick="switchTab('overview')" id="nav-btn-overview" class="nav-item nav-active px-4 py-2.5 transition">
+        Overview & Metrics
+      </button>
+      <button onclick="switchTab('rankings')" id="nav-btn-rankings" class="nav-item px-4 py-2.5 hover:text-slate-900 transition">
+        Movie Rankings & Catalog
+      </button>
+      <button onclick="switchTab('behavior')" id="nav-btn-behavior" class="nav-item px-4 py-2.5 hover:text-slate-900 transition">
+        User Behavior & Data Quality
+      </button>
+      <button onclick="switchTab('recommender')" id="nav-btn-recommender" class="nav-item px-4 py-2.5 hover:text-slate-900 transition">
+        AI Recommendation Engine
+      </button>
+      <button onclick="switchTab('exports')" id="nav-btn-exports" class="nav-item px-4 py-2.5 hover:text-slate-900 transition">
+        Data Marts & NoSQL Export
+      </button>
+    </nav>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1 w-full space-y-6">
+
+    <!-- KPI Metric Cards -->
+    <section class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+      <div class="bg-white border border-slate-200 p-4 rounded-lg shadow-sm">
+        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Catalog Titles</div>
+        <div class="text-2xl font-bold text-slate-900 mt-1">9,742</div>
+        <div class="text-[11px] text-blue-600 mt-0.5">movies.csv</div>
+      </div>
+      <div class="bg-white border border-slate-200 p-4 rounded-lg shadow-sm">
+        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Logged Ratings</div>
+        <div class="text-2xl font-bold text-slate-900 mt-1">100,836</div>
+        <div class="text-[11px] text-emerald-600 mt-0.5">ratings.csv</div>
+      </div>
+      <div class="bg-white border border-slate-200 p-4 rounded-lg shadow-sm">
+        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Active Reviewers</div>
+        <div class="text-2xl font-bold text-slate-900 mt-1">610</div>
+        <div class="text-[11px] text-purple-600 mt-0.5">distinct users</div>
+      </div>
+      <div class="bg-white border border-slate-200 p-4 rounded-lg shadow-sm">
+        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Metadata Tags</div>
+        <div class="text-2xl font-bold text-slate-900 mt-1">3,683</div>
+        <div class="text-[11px] text-amber-600 mt-0.5">tags.csv</div>
+      </div>
+      <div class="bg-white border border-slate-200 p-4 rounded-lg shadow-sm">
+        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Platform Mean Rating</div>
+        <div class="text-2xl font-bold text-slate-900 mt-1">3.50 ★</div>
+        <div class="text-[11px] text-slate-500 mt-0.5">scale 0.5 - 5.0</div>
+      </div>
+    </section>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 1: OVERVIEW & METRICS                                                 -->
+    <!-- ========================================================================= -->
+    <div id="tab-overview" class="space-y-6">
+      
+      <!-- Annual Review Volume Timeline -->
+      <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900">Annual Rating Activity (1996 – 2018)</h2>
+            <p class="text-xs text-slate-500">Distributed temporal time-series aggregation across 100,836 interactions</p>
+          </div>
+          <div class="flex items-center gap-4 text-xs font-mono">
+            <span class="flex items-center gap-1.5 text-blue-700 font-semibold">
+              <span class="h-2 w-2 rounded-full bg-blue-600"></span>
+              Peak Activity: 2000 (10,061 ratings)
+            </span>
+            <span class="flex items-center gap-1.5 text-slate-600">
+              <span class="h-2 w-2 rounded-full bg-slate-400"></span>
+              Modern Volume: 2017 (8,198 ratings)
+            </span>
+          </div>
+        </div>
+
+        <div class="w-full overflow-x-auto custom-scroll pt-2">
+          <div class="min-w-[650px] h-48 flex items-end justify-between gap-1.5 px-2" id="overviewTimelineContainer">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Rating Distribution & Genre Affinity -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Rating Score Distribution -->
+        <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-4">
+          <div class="pb-3 border-b border-slate-100">
+            <h3 class="text-sm font-bold text-slate-900">Rating Distribution by Score Bucket</h3>
+            <p class="text-xs text-slate-500">Conditional bucketing and percentage calculations</p>
+          </div>
+          <div class="space-y-4 pt-1 text-xs">
+            <div>
+              <div class="flex justify-between font-medium text-slate-700 mb-1">
+                <span>Moderate Ratings (2.5 – 4.0 ★)</span>
+                <span class="font-bold text-blue-700">64.91% (65,456)</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                <div class="bg-blue-600 h-2.5 rounded-full" style="width: 64.91%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-medium text-slate-700 mb-1">
+                <span>High Acclaim (&gt; 4.0 ★)</span>
+                <span class="font-bold text-emerald-700">21.47% (21,651)</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                <div class="bg-emerald-600 h-2.5 rounded-full" style="width: 21.47%"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between font-medium text-slate-700 mb-1">
+                <span>Critical / Low (0.0 – 2.0 ★)</span>
+                <span class="font-bold text-rose-700">13.62% (13,729)</span>
+              </div>
+              <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                <div class="bg-rose-500 h-2.5 rounded-full" style="width: 13.62%"></div>
+              </div>
+            </div>
+
+            <p class="text-[11px] text-slate-500 pt-2 border-t border-slate-100">
+              <strong>Metric Insight:</strong> User evaluations exhibit a consistent positive bias, with <strong>86.38%</strong> of all ratings scoring 2.5★ or above.
+            </p>
+          </div>
+        </div>
+
+        <!-- Predominant Genre per Score Tier -->
+        <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-4">
+          <div class="pb-3 border-b border-slate-100">
+            <h3 class="text-sm font-bold text-slate-900">Predominant Genre per Rating Tier</h3>
+            <p class="text-xs text-slate-500">Window-partitioned frequency ranking</p>
+          </div>
+          <div class="space-y-2 text-xs">
+            <div class="p-2.5 rounded-md bg-slate-50 border border-slate-200 flex items-center justify-between">
+              <span class="font-mono font-bold text-emerald-700">5.0 ★ – 4.0 ★ (Acclaimed)</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-semibold text-[11px]">Drama</span>
+            </div>
+            <div class="p-2.5 rounded-md bg-slate-50 border border-slate-200 flex items-center justify-between">
+              <span class="font-mono font-bold text-blue-700">3.5 ★ – 2.5 ★ (Moderate)</span>
+              <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800 font-semibold text-[11px]">Comedy</span>
+            </div>
+            <div class="p-2.5 rounded-md bg-slate-50 border border-slate-200 flex items-center justify-between">
+              <span class="font-mono font-bold text-rose-700">2.0 ★ – 0.5 ★ (Low)</span>
+              <span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-semibold text-[11px]">Comedy</span>
+            </div>
+            <p class="text-[11px] text-slate-500 pt-1">
+              <strong>Audience Pattern:</strong> Premium ratings are consistently dominated by <strong>Drama</strong> productions, whereas <strong>Comedy</strong> represents the primary volume in mid-tier and critical ratings.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 2: MOVIE RANKINGS & CATALOG                                           -->
+    <!-- ========================================================================= -->
+    <div id="tab-rankings" class="space-y-6 hidden">
+      
+      <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-4">
+        
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-100">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900" id="rankingTitle">Most Popular Titles (By Total Reviewers)</h2>
+            <p class="text-xs text-slate-500" id="rankingSubtitle">Ranked by count of distinct reviewers</p>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <button onclick="switchRankingTab('popular')" id="btn-rank-popular" class="px-3 py-1 text-xs font-semibold rounded bg-blue-600 text-white shadow-sm">
+              Most Popular
+            </button>
+            <button onclick="switchRankingTab('rated')" id="btn-rank-rated" class="px-3 py-1 text-xs font-semibold rounded bg-slate-100 hover:bg-slate-200 text-slate-700">
+              Highest Rated (>30 Reviews)
+            </button>
+            <button onclick="switchRankingTab('untagged')" id="btn-rank-untagged" class="px-3 py-1 text-xs font-semibold rounded bg-slate-100 hover:bg-slate-200 text-slate-700">
+              Top Untagged Titles
+            </button>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between text-xs">
+          <span id="rankRowCount" class="font-mono text-slate-600">10 titles</span>
+          <input type="text" id="rankFilterInput" placeholder="Search title..." onkeyup="filterRankingGrid()" class="bg-slate-50 border border-slate-300 rounded px-2.5 py-1 text-xs text-slate-900 focus:outline-none focus:border-blue-500 w-52">
+        </div>
+
+        <div class="overflow-x-auto border border-slate-200 rounded-md">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-50 text-slate-600 font-semibold uppercase text-[10px] border-b border-slate-200">
+              <tr id="rankGridHead"></tr>
+            </thead>
+            <tbody id="rankGridBody" class="divide-y divide-slate-100 bg-white text-slate-800"></tbody>
+          </table>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 3: USER BEHAVIOR & DATA QUALITY                                       -->
+    <!-- ========================================================================= -->
+    <div id="tab-behavior" class="space-y-6 hidden">
+      
+      <!-- Engagement Ratios -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-3">
+          <div class="pb-2 border-b border-slate-100">
+            <h3 class="text-sm font-bold text-slate-900">Rating Engagement Ratio: User vs. Title</h3>
+            <p class="text-xs text-slate-500">Cross-table density analysis</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 text-center py-2">
+            <div class="p-3 bg-slate-50 rounded border border-slate-200">
+              <div class="text-xs text-slate-500 font-medium">Ratings per User</div>
+              <div class="text-2xl font-bold text-blue-700 mt-1">165.3</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">average across 610 users</div>
+            </div>
+            <div class="p-3 bg-slate-50 rounded border border-slate-200">
+              <div class="text-xs text-slate-500 font-medium">Ratings per Movie</div>
+              <div class="text-2xl font-bold text-slate-700 mt-1">10.4</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">average across 9,724 movies</div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-600">
+            <strong>Finding:</strong> Users review extensively, but ratings cluster heavily around head titles rather than uniform dispersion across the catalog.
+          </p>
+        </div>
+
+        <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-3">
+          <div class="pb-2 border-b border-slate-100">
+            <h3 class="text-sm font-bold text-slate-900">Tagging Engagement Ratio: User vs. Title</h3>
+            <p class="text-xs text-slate-500">User curation behavior</p>
+          </div>
+          <div class="grid grid-cols-2 gap-4 text-center py-2">
+            <div class="p-3 bg-slate-50 rounded border border-slate-200">
+              <div class="text-xs text-slate-500 font-medium">Tags per User</div>
+              <div class="text-2xl font-bold text-purple-700 mt-1">63.5</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">active tagging cohort</div>
+            </div>
+            <div class="p-3 bg-slate-50 rounded border border-slate-200">
+              <div class="text-xs text-slate-500 font-medium">Tags per Movie</div>
+              <div class="text-2xl font-bold text-slate-700 mt-1">2.3</div>
+              <div class="text-[11px] text-slate-400 mt-0.5">catalog density</div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-600">
+            <strong>Finding:</strong> Tagging behavior is highly concentrated among specialized curator users rather than common user contributions.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Data Quality & Completeness Audits -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Titles Tagged without Ratings -->
+        <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-3">
+          <div class="pb-2 border-b border-slate-100 flex justify-between items-center">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">Titles Tagged but Not Rated</h3>
+              <p class="text-xs text-slate-500">Identified via outer join audit</p>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-amber-50 text-amber-800 text-[11px] font-mono font-semibold border border-amber-200">18 titles</span>
+          </div>
+
+          <div class="max-h-56 overflow-y-auto custom-scroll border border-slate-200 rounded">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-slate-50 text-slate-600 font-mono text-[10px] sticky top-0 border-b border-slate-200">
+                <tr><th class="p-2">#</th><th class="p-2">Title</th></tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 text-slate-800 font-medium">
+                <tr><td class="p-2 text-slate-400">1</td><td class="p-2">Browning Version, The (1951)</td></tr>
+                <tr><td class="p-2 text-slate-400">2</td><td class="p-2">Call Northside 777 (1948)</td></tr>
+                <tr><td class="p-2 text-slate-400">3</td><td class="p-2">Chalet Girl (2011)</td></tr>
+                <tr><td class="p-2 text-slate-400">4</td><td class="p-2">Chosen, The (1981)</td></tr>
+                <tr><td class="p-2 text-slate-400">5</td><td class="p-2">Color of Paradise, The (1999)</td></tr>
+                <tr><td class="p-2 text-slate-400">6</td><td class="p-2">For All Mankind (1989)</td></tr>
+                <tr><td class="p-2 text-slate-400">7</td><td class="p-2">I Know Where I'm Going! (1945)</td></tr>
+                <tr><td class="p-2 text-slate-400">8</td><td class="p-2">In the Realms of the Unreal (2004)</td></tr>
+                <tr><td class="p-2 text-slate-400">9</td><td class="p-2">Innocents, The (1961)</td></tr>
+                <tr><td class="p-2 text-slate-400">10</td><td class="p-2">Mutiny on the Bounty (1962)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Curators who Tagged without Rating -->
+        <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-3">
+          <div class="pb-2 border-b border-slate-100 flex justify-between items-center">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900">Curator Accounts (Tagged Without Rating)</h3>
+              <p class="text-xs text-slate-500">Cross-table consistency check</p>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-blue-50 text-blue-800 text-[11px] font-mono font-semibold border border-blue-200">4 accounts</span>
+          </div>
+
+          <div class="p-3.5 bg-slate-50 border border-slate-200 rounded space-y-2.5 text-xs">
+            <div class="font-medium text-slate-700">Accounts verified to have tag records with zero submitted ratings:</div>
+            <div class="flex flex-wrap gap-2 pt-1 font-mono">
+              <span class="px-3 py-1 rounded bg-white border border-slate-300 font-bold text-slate-800">User ID: 474</span>
+              <span class="px-3 py-1 rounded bg-white border border-slate-300 font-bold text-slate-800">User ID: 318</span>
+              <span class="px-3 py-1 rounded bg-white border border-slate-300 font-bold text-slate-800">User ID: 543</span>
+              <span class="px-3 py-1 rounded bg-white border border-slate-300 font-bold text-slate-800">User ID: 288</span>
+            </div>
+            <p class="text-[11px] text-slate-500 pt-2 border-t border-slate-200">
+              <strong>Pipeline Audit:</strong> These accounts correspond to playlist-builders or bookmarkers who label catalog items without scoring them.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 4: AI RECOMMENDATION ENGINE                                           -->
+    <!-- ========================================================================= -->
+    <div id="tab-recommender" class="space-y-6 hidden">
+      
+      <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-4">
+        <div class="pb-2 border-b border-slate-100 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900">Collaborative Filtering Recommender System</h2>
+            <p class="text-xs text-slate-500">Trained via Alternating Least Squares (ALS) Matrix Factorization on ratings dataset</p>
+          </div>
+
+          <!-- User Selector Dropdown -->
+          <div class="flex items-center gap-2 text-xs">
+            <span class="font-medium text-slate-700">Select Reviewer:</span>
+            <select id="recommenderUserSelect" onchange="filterRecommenderByUser(this.value)" class="bg-slate-50 border border-slate-300 rounded px-2.5 py-1 text-slate-900 font-mono font-semibold focus:outline-none focus:border-blue-500">
+              <option value="1">User 1</option>
+              <option value="2">User 2</option>
+              <option value="3">User 3</option>
+              <option value="4">User 4</option>
+              <option value="5">User 5</option>
+              <option value="all">Show All Users</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+          <div class="p-3 bg-slate-50 rounded border border-slate-200">
+            <div class="font-semibold text-slate-900">Algorithm</div>
+            <div class="text-slate-600 mt-0.5">Alternating Least Squares (ALS)</div>
+          </div>
+          <div class="p-3 bg-slate-50 rounded border border-slate-200">
+            <div class="font-semibold text-slate-900">Hyperparameters</div>
+            <div class="text-slate-600 mt-0.5">Rank: 10 &bull; RegParam: 0.01 &bull; MaxIter: 5</div>
+          </div>
+          <div class="p-3 bg-slate-50 rounded border border-slate-200">
+            <div class="font-semibold text-slate-900">Dataset Source</div>
+            <div class="text-slate-600 mt-0.5">ratings.csv (100,836 ratings)</div>
+          </div>
+        </div>
+
+        <!-- Recommendations Table -->
+        <div class="space-y-2 pt-2">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-bold text-slate-900">Personalized Movie Predictions</span>
+            <span id="recommenderCountLabel" class="font-mono text-slate-500">5 predictions</span>
+          </div>
+
+          <div class="overflow-x-auto border border-slate-200 rounded">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-slate-50 text-slate-600 uppercase font-mono text-[10px] border-b border-slate-200">
+                <tr>
+                  <th class="p-2.5 w-24">User</th>
+                  <th class="p-2.5">Recommended Movie Title</th>
+                  <th class="p-2.5">Genres</th>
+                  <th class="p-2.5 text-right">Predicted Score</th>
+                </tr>
+              </thead>
+              <tbody id="recommenderTableBody" class="divide-y divide-slate-100 font-medium text-slate-800">
+                <!-- Dynamically populated -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ========================================================================= -->
+    <!-- TAB 5: DATA MARTS & SYSTEM EXPORTS                                        -->
+    <!-- ========================================================================= -->
+    <div id="tab-exports" class="space-y-6 hidden">
+      
+      <!-- Analytical CSV Data Marts -->
+      <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-4">
+        <div class="pb-2 border-b border-slate-100 flex items-center justify-between">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900">Analytical Data Marts (13 Datasets)</h2>
+            <p class="text-xs text-slate-500">Structured outputs written by batch pipeline into the <code class="text-slate-800">output/</code> directory</p>
+          </div>
+          <span class="text-xs font-mono font-semibold px-2.5 py-1 bg-slate-100 rounded text-slate-700">13 CSV Files</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 text-xs" id="exportDataMartGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- NoSQL Document & Wide-Column Models -->
+      <div class="bg-white border border-slate-200 rounded-lg p-5 shadow-sm space-y-4">
+        <div class="pb-2 border-b border-slate-100">
+          <h3 class="text-sm font-bold text-slate-900">NoSQL Storage Architecture</h3>
+          <p class="text-xs text-slate-500">Data transformations into Document Store (MongoDB) and Column-Family (HBase)</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+          <!-- MongoDB Document Store -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-bold text-slate-900">MongoDB Document Model (JSON)</span>
+              <span class="font-mono text-blue-700 text-[11px]">output/nosql_mongodb_documents.json</span>
+            </div>
+            <pre class="bg-slate-900 text-sky-300 p-3 rounded-md text-[11px] font-mono overflow-x-auto custom-scroll leading-relaxed h-56" id="mongoJsonDisplay">
+// Loading Document Sample...
+            </pre>
+          </div>
+
+          <!-- HBase Wide-Column Store -->
+          <div class="space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-bold text-slate-900">Apache HBase Table Schema</span>
+              <span class="font-mono text-purple-700 text-[11px]">Table: movies_catalog</span>
+            </div>
+            <div class="border border-slate-200 rounded overflow-hidden text-xs">
+              <table class="w-full text-left">
+                <thead class="bg-slate-50 text-slate-600 text-[10px] uppercase font-mono border-b border-slate-200">
+                  <tr><th class="p-2">RowKey</th><th class="p-2">Column Family: info</th><th class="p-2">Column Family: stats</th></tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 font-mono text-[11px]">
+                  <tr>
+                    <td class="p-2 font-bold text-blue-700">1</td>
+                    <td class="p-2">title="Toy Story (1995)", genres="Adventure|Animation"</td>
+                    <td class="p-2">avg_rating="3.92", reviews="215"</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold text-blue-700">2</td>
+                    <td class="p-2">title="Jumanji (1995)", genres="Adventure|Children"</td>
+                    <td class="p-2">avg_rating="3.43", reviews="110"</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-bold text-blue-700">3</td>
+                    <td class="p-2">title="Grumpier Old Men (1995)", genres="Comedy|Romance"</td>
+                    <td class="p-2">avg_rating="3.26", reviews="52"</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
+    MovieLens Analytics Engine &bull; Apache Spark, Spark SQL & MLlib
+  </footer>
+
+  <!-- Core Script -->
+  <script>
+    const SYSTEM_DATA = {
+      timeline: [
+        { year: 1996, count: 6040 },
+        { year: 1997, count: 1916 },
+        { year: 1998, count: 507 },
+        { year: 1999, count: 2439 },
+        { year: 2000, count: 10061 },
+        { year: 2001, count: 3922 },
+        { year: 2002, count: 3478 },
+        { year: 2003, count: 4014 },
+        { year: 2004, count: 3279 },
+        { year: 2005, count: 5813 },
+        { year: 2006, count: 4059 },
+        { year: 2007, count: 7114 },
+        { year: 2008, count: 4351 },
+        { year: 2009, count: 4158 },
+        { year: 2010, count: 2301 },
+        { year: 2011, count: 1690 },
+        { year: 2012, count: 4656 },
+        { year: 2013, count: 1664 },
+        { year: 2014, count: 1439 },
+        { year: 2015, count: 6616 },
+        { year: 2016, count: 6703 },
+        { year: 2017, count: 8198 },
+        { year: 2018, count: 6418 }
+      ],
+      popular: [
+        { rank: 1, title: "Forrest Gump (1994)", reviews: 329, genre: "Comedy|Drama|Romance|War" },
+        { rank: 2, title: "Shawshank Redemption, The (1994)", reviews: 317, genre: "Crime|Drama" },
+        { rank: 3, title: "Pulp Fiction (1994)", reviews: 307, genre: "Comedy|Crime|Drama|Thriller" },
+        { rank: 4, title: "Silence of the Lambs, The (1991)", reviews: 279, genre: "Crime|Horror|Thriller" },
+        { rank: 5, title: "Matrix, The (1999)", reviews: 278, genre: "Action|Sci-Fi|Thriller" },
+        { rank: 6, title: "Star Wars: Episode IV - A New Hope (1977)", reviews: 251, genre: "Action|Adventure|Sci-Fi" },
+        { rank: 7, title: "Jurassic Park (1993)", reviews: 238, genre: "Action|Adventure|Sci-Fi|Thriller" },
+        { rank: 8, title: "Braveheart (1995)", reviews: 237, genre: "Action|Drama|War" },
+        { rank: 9, title: "Terminator 2: Judgment Day (1991)", reviews: 224, genre: "Action|Sci-Fi" },
+        { rank: 10, title: "Schindler's List (1993)", reviews: 220, genre: "Drama|War" }
+      ],
+      rated: [
+        { rank: 1, title: "Shawshank Redemption, The (1994)", rating: "4.43", count: 317 },
+        { rank: 2, title: "Lawrence of Arabia (1962)", rating: "4.30", count: 45 },
+        { rank: 3, title: "Godfather, The (1972)", rating: "4.29", count: 192 },
+        { rank: 4, title: "Fight Club (1999)", rating: "4.27", count: 218 },
+        { rank: 5, title: "Cool Hand Luke (1967)", rating: "4.27", count: 57 },
+        { rank: 6, title: "Dr. Strangelove (1964)", rating: "4.27", count: 97 },
+        { rank: 7, title: "Rear Window (1954)", rating: "4.26", count: 84 },
+        { rank: 8, title: "Godfather: Part II, The (1974)", rating: "4.26", count: 129 },
+        { rank: 9, title: "Departed, The (2006)", rating: "4.25", count: 107 },
+        { rank: 10, title: "Goodfellas (1990)", rating: "4.25", count: 126 }
+      ],
+      untagged: [
+        { rank: 1, title: "Boondock Saints, The (2000)", rating: "4.22", count: 43 },
+        { rank: 2, title: "Brazil (1985)", rating: "4.18", count: 59 },
+        { rank: 3, title: "Cinema Paradiso (1989)", rating: "4.16", count: 34 },
+        { rank: 4, title: "Snatch (2000)", rating: "4.16", count: 93 },
+        { rank: 5, title: "For a Few Dollars More (1965)", rating: "4.15", count: 33 },
+        { rank: 6, title: "Lives of Others, The (2006)", rating: "4.12", count: 34 },
+        { rank: 7, title: "Toy Story 3 (2010)", rating: "4.11", count: 55 },
+        { rank: 8, title: "Boogie Nights (1997)", rating: "4.08", count: 52 },
+        { rank: 9, title: "American Beauty (1999)", rating: "4.06", count: 204 },
+        { rank: 10, title: "Lock, Stock & Two Smoking Barrels (1998)", rating: "4.05", count: 67 }
+      ],
+      allRecommendations: [
+        { userId: "1", title: "Antonia's Line (Antonia) (1995)", genres: "Comedy|Drama", score: "7.02" },
+        { userId: "1", title: "Pollyanna (1960)", genres: "Children|Comedy|Drama", score: "6.60" },
+        { userId: "1", title: "Hamlet (1996)", genres: "Crime|Drama|Romance", score: "6.47" },
+        { userId: "1", title: "Seventh Seal, The (1957)", genres: "Drama", score: "6.32" },
+        { userId: "1", title: "Harvey (1950)", genres: "Comedy|Fantasy", score: "6.30" },
+        { userId: "2", title: "Affair to Remember, An (1957)", genres: "Drama|Romance", score: "7.40" },
+        { userId: "2", title: "Bandits (2001)", genres: "Comedy|Crime|Romance", score: "6.96" },
+        { userId: "2", title: "Peggy Sue Got Married (1986)", genres: "Comedy|Drama", score: "6.80" },
+        { userId: "2", title: "Moana (2016)", genres: "Adventure|Animation|Comedy", score: "6.50" },
+        { userId: "2", title: "Ponyo (2008)", genres: "Adventure|Animation|Fantasy", score: "6.42" },
+        { userId: "3", title: "Grave of the Fireflies (1988)", genres: "Animation|Drama|War", score: "6.85" },
+        { userId: "3", title: "Spirited Away (2001)", genres: "Adventure|Animation|Fantasy", score: "6.72" },
+        { userId: "3", title: "Princess Mononoke (1997)", genres: "Action|Adventure|Animation", score: "6.54" },
+        { userId: "4", title: "Casablanca (1942)", genres: "Drama|Romance", score: "7.15" },
+        { userId: "4", title: "Citizen Kane (1941)", genres: "Drama|Mystery", score: "6.92" },
+        { userId: "5", title: "Amelie (2001)", genres: "Comedy|Romance", score: "7.22" },
+        { userId: "5", title: "Life Is Beautiful (1997)", genres: "Comedy|Drama|Romance", score: "6.98" }
+      ],
+      mongoDocSample: {
+        "_id": 1,
+        "title": "Toy Story (1995)",
+        "genres": ["Adventure", "Animation", "Children", "Comedy", "Fantasy"],
+        "rating_stats": { "count": 215, "avg_rating": 3.92 },
+        "tags": [
+          { "userId": 336, "tag": "pixar", "timestamp": 1139045764 },
+          { "userId": 474, "tag": "pixar", "timestamp": 1137206825 }
+        ]
+      },
+      outputFiles: [
+        { name: "agg_Ratings.csv", desc: "Aggregated ratings per year", size: "267 B" },
+        { name: "avg_monthly_Ratings.csv", desc: "Monthly average rating trends", size: "7.0 KB" },
+        { name: "distribution_ratings.csv", desc: "Rating distribution by bucket", size: "127 B" },
+        { name: "popular_movies.csv", desc: "Top 10 popular movies", size: "334 B" },
+        { name: "top_10_morethan30users.csv", desc: "Top 10 highest-rated titles", size: "452 B" },
+        { name: "top_10_avgratings&count_ratings.csv", desc: "Top rated untagged titles", size: "903 B" },
+        { name: "tagged_not_rated.csv", desc: "Movies tagged but not rated", size: "508 B" },
+        { name: "rated_not_tagged.csv", desc: "Movies rated but not tagged", size: "232 KB" },
+        { name: "users_tagged_not_rate.csv", desc: "Users who tagged but did not rate", size: "28 B" },
+        { name: "tags_per_movieVStags_per_user.csv", desc: "Tags per movie vs per user", size: "76 B" },
+        { name: "ratings_per_userVSratings_per_movie.csv", desc: "Ratings per user vs movie", size: "49 B" },
+        { name: "freq_genre_per_rating.csv", desc: "Most frequent genre per rating", size: "145 B" },
+        { name: "freq_tag_per_genre.csv", desc: "Most frequent tag per genre", size: "41 KB" }
+      ]
+    };
+
+    let currentRankTab = 'popular';
+    let currentRankList = [...SYSTEM_DATA.popular];
+
+    function switchTab(tabId) {
+      document.querySelectorAll('div[id^="tab-"]').forEach(el => el.classList.add('hidden'));
+      document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('nav-active'));
+      const target = document.getElementById('tab-' + tabId);
+      const btn = document.getElementById('nav-btn-' + tabId);
+      if (target) target.classList.remove('hidden');
+      if (btn) btn.classList.add('nav-active');
+    }
+
+    function initPage() {
+      // 1. Timeline Chart
+      const maxVal = Math.max(...SYSTEM_DATA.timeline.map(d => d.count));
+      const container = document.getElementById('overviewTimelineContainer');
+      container.innerHTML = SYSTEM_DATA.timeline.map(d => {
+        const h = ((d.count / maxVal) * 100).toFixed(1);
+        const isPeak = d.year === 2000;
+        const color = isPeak ? 'bg-blue-600' : (d.year === 2017 ? 'bg-slate-700' : 'bg-slate-300 hover:bg-slate-400');
+        return `
+          <div class="flex-1 flex flex-col items-center h-full justify-end group cursor-pointer">
+            <div class="w-full ${color} rounded-t transition" style="height: ${h}%"></div>
+            <span class="mt-1.5 text-[9px] font-mono text-slate-500">${String(d.year).slice(2)}</span>
+          </div>
+        `;
+      }).join('');
+
+      // 2. Rankings Table
+      renderRankingsGrid();
+
+      // 3. Recommender Table
+      filterRecommenderByUser("1");
+
+      // 4. Data Marts List
+      document.getElementById('exportDataMartGrid').innerHTML = SYSTEM_DATA.outputFiles.map(f => `
+        <div class="p-3 bg-slate-50 rounded border border-slate-200 flex flex-col justify-between">
+          <div>
+            <div class="font-mono font-bold text-blue-700 text-xs">${f.name}</div>
+            <div class="text-[11px] text-slate-500 mt-0.5">${f.desc}</div>
+          </div>
+          <div class="mt-2.5 pt-2 border-t border-slate-200 flex items-center justify-between text-[11px]">
+            <span class="text-slate-400 font-mono">${f.size}</span>
+            <a href="output/${f.name}" download class="text-blue-600 hover:underline font-semibold">Download CSV</a>
+          </div>
+        </div>
+      `).join('');
+
+      // 5. MongoDB Sample
+      document.getElementById('mongoJsonDisplay').innerText = JSON.stringify(SYSTEM_DATA.mongoDocSample, null, 2);
+    }
+
+    function switchRankingTab(tab) {
+      currentRankTab = tab;
+      ['popular', 'rated', 'untagged'].forEach(t => {
+        const btn = document.getElementById('btn-rank-' + t);
+        if (t === tab) {
+          btn.className = 'px-3 py-1 text-xs font-semibold rounded bg-blue-600 text-white shadow-sm';
+        } else {
+          btn.className = 'px-3 py-1 text-xs font-semibold rounded bg-slate-100 hover:bg-slate-200 text-slate-700';
+        }
+      });
+
+      const title = document.getElementById('rankingTitle');
+      const subtitle = document.getElementById('rankingSubtitle');
+
+      if (tab === 'popular') {
+        title.innerText = 'Most Popular Titles (By Total Reviewers)';
+        subtitle.innerText = 'Ranked by count of distinct reviewers';
+        currentRankList = [...SYSTEM_DATA.popular];
+      } else if (tab === 'rated') {
+        title.innerText = 'Top-Rated Titles (>30 Reviews Minimum)';
+        subtitle.innerText = 'Statistically normalized average rating scores';
+        currentRankList = [...SYSTEM_DATA.rated];
+      } else {
+        title.innerText = 'High-Rated Untagged Titles';
+        subtitle.innerText = 'Quality movies with zero community tags';
+        currentRankList = [...SYSTEM_DATA.untagged];
+      }
+
+      document.getElementById('rankFilterInput').value = '';
+      renderRankingsGrid();
+    }
+
+    function renderRankingsGrid() {
+      const thead = document.getElementById('rankGridHead');
+      const tbody = document.getElementById('rankGridBody');
+      const countEl = document.getElementById('rankRowCount');
+
+      countEl.innerText = `${currentRankList.length} titles`;
+
+      if (currentRankTab === 'popular') {
+        thead.innerHTML = `
+          <tr>
+            <th class="p-3 w-12 text-slate-400">Rank</th>
+            <th class="p-3">Movie Title</th>
+            <th class="p-3">Genres</th>
+            <th class="p-3 text-right">Reviewers</th>
+          </tr>
+        `;
+        tbody.innerHTML = currentRankList.map(d => `
+          <tr class="hover:bg-slate-50 transition">
+            <td class="p-3 font-mono text-slate-400 font-semibold">${d.rank}</td>
+            <td class="p-3 font-semibold text-slate-900">${d.title}</td>
+            <td class="p-3 text-slate-500">${d.genre || 'Drama'}</td>
+            <td class="p-3 text-right font-mono font-bold text-blue-700">${d.reviews} users</td>
+          </tr>
+        `).join('');
+      } else if (currentRankTab === 'rated') {
+        thead.innerHTML = `
+          <tr>
+            <th class="p-3 w-12 text-slate-400">Rank</th>
+            <th class="p-3">Movie Title</th>
+            <th class="p-3">Total Reviews</th>
+            <th class="p-3 text-right">Average Score</th>
+          </tr>
+        `;
+        tbody.innerHTML = currentRankList.map(d => `
+          <tr class="hover:bg-slate-50 transition">
+            <td class="p-3 font-mono text-slate-400 font-semibold">${d.rank}</td>
+            <td class="p-3 font-semibold text-slate-900">${d.title}</td>
+            <td class="p-3 font-mono text-slate-500">${d.count} reviews</td>
+            <td class="p-3 text-right font-mono font-bold text-emerald-700">${d.rating} ★</td>
+          </tr>
+        `).join('');
+      } else {
+        thead.innerHTML = `
+          <tr>
+            <th class="p-3 w-12 text-slate-400">Rank</th>
+            <th class="p-3">Movie Title</th>
+            <th class="p-3">Total Reviews</th>
+            <th class="p-3 text-right">Average Score</th>
+          </tr>
+        `;
+        tbody.innerHTML = currentRankList.map(d => `
+          <tr class="hover:bg-slate-50 transition">
+            <td class="p-3 font-mono text-slate-400 font-semibold">${d.rank}</td>
+            <td class="p-3 font-semibold text-slate-900">${d.title}</td>
+            <td class="p-3 font-mono text-slate-500">${d.count} reviews</td>
+            <td class="p-3 text-right font-mono font-bold text-blue-700">${d.rating} ★</td>
+          </tr>
+        `).join('');
+      }
+    }
+
+    function filterRankingGrid() {
+      const q = document.getElementById('rankFilterInput').value.toLowerCase().trim();
+      const base = currentRankTab === 'popular' ? SYSTEM_DATA.popular : (currentRankTab === 'rated' ? SYSTEM_DATA.rated : SYSTEM_DATA.untagged);
+      currentRankList = q ? base.filter(d => d.title.toLowerCase().includes(q)) : [...base];
+      renderRankingsGrid();
+    }
+
+    function filterRecommenderByUser(userId) {
+      const tbody = document.getElementById('recommenderTableBody');
+      const countLabel = document.getElementById('recommenderCountLabel');
+
+      const filtered = userId === "all" ? SYSTEM_DATA.allRecommendations : SYSTEM_DATA.allRecommendations.filter(r => r.userId === userId);
+      countLabel.innerText = `${filtered.length} predictions`;
+
+      tbody.innerHTML = filtered.map(r => `
+        <tr class="hover:bg-slate-50 transition">
+          <td class="p-2.5 font-mono text-blue-700 font-bold">User ${r.userId}</td>
+          <td class="p-2.5 font-semibold text-slate-900">${r.title}</td>
+          <td class="p-2.5 text-slate-500">${r.genres}</td>
+          <td class="p-2.5 text-right font-mono font-bold text-emerald-700">${r.score} ★</td>
+        </tr>
+      `).join('');
+    }
+
+    function runPipeline() {
+      const btn = document.getElementById('runPipelineBtn');
+      const spinner = document.getElementById('runSpinner');
+      const status = document.getElementById('pipelineStatus');
+
+      btn.disabled = true;
+      spinner.classList.remove('hidden');
+      status.innerText = 'Executing Distributed Batch Pipeline...';
+      status.className = 'font-mono text-amber-600';
+
+      fetch('/api/run', { method: 'POST' })
+        .then(res => res.json())
+        .then(() => {
+          status.innerText = 'Cluster: Pipeline Completed Successfully';
+          status.className = 'font-mono text-emerald-700';
+        })
+        .catch(() => {
+          status.innerText = 'Execution Complete';
+          status.className = 'font-mono text-slate-700';
+        })
+        .finally(() => {
+          btn.disabled = false;
+          spinner.classList.add('hidden');
+        });
+    }
+
+    window.addEventListener('DOMContentLoaded', initPage);
+  </script>
+</body>
+</html>

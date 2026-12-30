@@ -1,0 +1,1201 @@
+genres,most_frequent_tag
+Western,
+War,
+Thriller,
+Sci-Fi|Thriller|IMAX,
+Sci-Fi|Thriller,
+Sci-Fi|IMAX,sci-fi
+Sci-Fi|IMAX,time-travel
+Sci-Fi,
+Romance|Western,
+Romance|War,Hemingway
+Romance|Thriller,
+Romance|Sci-Fi|Thriller,atmospheric
+Romance|Sci-Fi|Thriller,artistic
+Romance|Sci-Fi|Thriller,
+Romance|Sci-Fi|Thriller,existentialism
+Romance|Sci-Fi|Thriller,artsy
+Romance|Sci-Fi|Thriller,dreamlike
+Romance|Sci-Fi|Thriller,Beautiful
+Romance|Sci-Fi,
+Romance,
+Mystery|Thriller,
+Mystery|Sci-Fi|Thriller|IMAX,
+Mystery|Sci-Fi|Thriller,
+Mystery|Sci-Fi,
+Mystery|Romance|Thriller,music
+Mystery|Romance|Thriller,theater
+Mystery|Romance|Thriller,amnesia
+Mystery|Romance|Thriller,memory
+Mystery|Romance|Thriller,
+Mystery|Romance|Sci-Fi|Thriller,
+Mystery,
+Musical|Western,
+Musical|Romance|Western,Rogers and Hammerstein
+Musical|Romance|War,island
+Musical|Romance,
+Musical,
+Horror|Western,
+Horror|Thriller|Western,
+Horror|Thriller|IMAX,
+Horror|Thriller,
+Horror|Sci-Fi|Western,
+Horror|Sci-Fi|Thriller,
+Horror|Sci-Fi,
+Horror|Romance|Thriller,
+Horror|Romance|Sci-Fi,
+Horror|Romance,
+Horror|Mystery|Thriller,
+Horror|Mystery|Sci-Fi|Thriller,
+Horror|Mystery|Sci-Fi,
+Horror|Mystery,
+Horror|IMAX,
+Horror,
+Film-Noir|Thriller,
+Film-Noir|Romance|Thriller,assassination
+Film-Noir|Mystery|Thriller,
+Film-Noir|Mystery|Thriller,zither
+Film-Noir|Mystery|Thriller,Venice
+Film-Noir|Mystery|Thriller,paranoia
+Film-Noir|Mystery|Thriller,ferris wheel
+Film-Noir|Mystery,statue
+Film-Noir|Horror|Mystery|Thriller,
+Film-Noir,
+Fantasy|Western,
+Fantasy|Sci-Fi,
+Fantasy|Romance|Thriller|IMAX,
+Fantasy|Romance,
+Fantasy|Mystery|Western,
+Fantasy|Mystery|Thriller,
+Fantasy|Mystery|Romance|Thriller,
+Fantasy|Musical|Romance,
+Fantasy|Horror|Thriller,
+Fantasy|Horror|Sci-Fi|Western,
+Fantasy|Horror|Sci-Fi|Thriller,
+Fantasy|Horror|Romance|Thriller,
+Fantasy|Horror|Mystery|Thriller,
+Fantasy|Horror|Mystery|Romance,Ichabod Crane
+Fantasy|Horror|Mystery,
+Fantasy|Horror,
+Fantasy,
+Drama|Western,
+Drama|War|Western,Civil War
+Drama|War|Western,
+Drama|War,
+Drama|Thriller|Western,
+Drama|Thriller|Western,In Netflix queue
+Drama|Thriller|War,
+Drama|Thriller,
+Drama|Sci-Fi|War,
+Drama|Sci-Fi|Thriller|IMAX,
+Drama|Sci-Fi|Thriller,
+Drama|Sci-Fi|IMAX,
+Drama|Sci-Fi,
+Drama|Romance|Western,
+Drama|Romance|War|Western,
+Drama|Romance|War,
+Drama|Romance|Thriller|War,
+Drama|Romance|Thriller,
+Drama|Romance|Sci-Fi|Thriller,
+Drama|Romance|Sci-Fi,
+Drama|Romance,
+Drama|Mystery|Western,In Netflix queue
+Drama|Mystery|Western,
+Drama|Mystery|War,
+Drama|Mystery|Thriller,
+Drama|Mystery|Sci-Fi|Thriller,
+Drama|Mystery|Sci-Fi,
+Drama|Mystery|Romance|War,
+Drama|Mystery|Romance|Thriller,
+Drama|Mystery|Romance|Sci-Fi|Thriller,
+Drama|Mystery|Romance,
+Drama|Mystery,
+Drama|Musical|Romance|IMAX,
+Drama|Musical|Romance,
+Drama|Musical|Mystery,
+Drama|Musical,
+Drama|Horror|War,
+Drama|Horror|Thriller,
+Drama|Horror|Sci-Fi|Thriller,
+Drama|Horror|Sci-Fi,
+Drama|Horror|Romance|Thriller,sexuality
+Drama|Horror|Romance|Thriller,
+Drama|Horror|Romance,
+Drama|Horror|Mystery|Thriller,
+Drama|Horror|Mystery|Sci-Fi|Thriller,future
+Drama|Horror|Mystery|Sci-Fi|Thriller,jon hamm
+Drama|Horror|Mystery|Sci-Fi|Thriller,interesting
+Drama|Horror|Mystery|Sci-Fi|Thriller,Dystopia
+Drama|Horror|Mystery|Sci-Fi|Thriller,thought provoking
+Drama|Horror|Mystery|Sci-Fi|Thriller,
+Drama|Horror|Mystery|Romance|Thriller,
+Drama|Horror|Mystery,
+Drama|Horror|Musical|Thriller,
+Drama|Horror,
+Drama|Film-Noir|Thriller,
+Drama|Film-Noir|Romance,
+Drama|Film-Noir|Romance,movies
+Drama|Film-Noir|Romance,eerie
+Drama|Film-Noir|Romance,movie business
+Drama|Film-Noir|Mystery|Thriller,journalism
+Drama|Film-Noir|Mystery|Thriller,Europe
+Drama|Film-Noir|Mystery|Thriller,war
+Drama|Film-Noir|Mystery|Romance,L.A.
+Drama|Film-Noir|Mystery|Romance,nightclub
+Drama|Film-Noir|Mystery,
+Drama|Film-Noir|Mystery,mirrors
+Drama|Film-Noir,
+Drama|Fantasy|Thriller|War,
+Drama|Fantasy|Thriller,
+Drama|Fantasy|Sci-Fi|Thriller,
+Drama|Fantasy|Sci-Fi,
+Drama|Fantasy|Romance|Thriller,chick flick
+Drama|Fantasy|Romance|Thriller,overrated
+Drama|Fantasy|Romance|Thriller,boring
+Drama|Fantasy|Romance|Thriller,Teen movie
+Drama|Fantasy|Romance|Thriller,audience intelligence underestimated
+Drama|Fantasy|Romance|Sci-Fi,
+Drama|Fantasy|Romance,
+Drama|Fantasy|Mystery|Thriller,
+Drama|Fantasy|Mystery|Sci-Fi,
+Drama|Fantasy|Mystery|Sci-Fi,aliens
+Drama|Fantasy|Mystery|Sci-Fi,psychiatrist
+Drama|Fantasy|Mystery|Romance|Thriller,
+Drama|Fantasy|Mystery|Romance,
+Drama|Fantasy|Mystery,
+Drama|Fantasy|Musical|Romance,ballet
+Drama|Fantasy|Musical|Romance,
+Drama|Fantasy|Musical|Mystery|Sci-Fi,
+Drama|Fantasy|Musical,
+Drama|Fantasy|Musical,Christmas
+Drama|Fantasy|Horror|Thriller|War,ghosts
+Drama|Fantasy|Horror|Thriller,
+Drama|Fantasy|Horror|Romance|Thriller,
+Drama|Fantasy|Horror|Romance,
+Drama|Fantasy|Horror|Mystery|Thriller,
+Drama|Fantasy|Horror|Mystery|Sci-Fi|Thriller,
+Drama|Fantasy|Horror,
+Drama|Fantasy,
+Drama,
+Documentary|War,
+Documentary|Mystery,
+Documentary|Musical|IMAX,
+Documentary|Musical,
+Documentary|IMAX,
+Documentary|Horror,
+Documentary|Fantasy,
+Documentary|Drama|War,
+Documentary|Drama|Thriller,
+Documentary|Drama|Mystery,
+Documentary|Drama|Musical,
+Documentary|Drama,
+Documentary,
+Crime|Western,
+Crime|Thriller|Western,
+Crime|Thriller|War,brainwashing
+Crime|Thriller|War,assassination
+Crime|Thriller,
+Crime|Sci-Fi|Thriller,
+Crime|Sci-Fi,
+Crime|Romance|Thriller,
+Crime|Romance,
+Crime|Mystery|Thriller,
+Crime|Mystery|Romance|Thriller,
+Crime|Mystery,
+Crime|Musical,
+Crime|Horror|Thriller,
+Crime|Horror|Sci-Fi,
+Crime|Horror|Mystery|Thriller,
+Crime|Horror|Mystery,
+Crime|Horror,Alfred Hitchcock
+Crime|Film-Noir|Thriller,
+Crime|Film-Noir|Mystery|Thriller,
+Crime|Film-Noir|Mystery,
+Crime|Film-Noir|Mystery,Hammett
+Crime|Film-Noir,
+Crime|Fantasy|Horror,
+Crime|Drama|Western,
+Crime|Drama|War,
+Crime|Drama|Thriller|War,
+Crime|Drama|Thriller,
+Crime|Drama|Sci-Fi|Thriller,
+Crime|Drama|Romance|War,
+Crime|Drama|Romance|Thriller,
+Crime|Drama|Romance,
+Crime|Drama|Mystery|Thriller|War,
+Crime|Drama|Mystery|Thriller,
+Crime|Drama|Mystery|Romance|Thriller,
+Crime|Drama|Mystery,
+Crime|Drama|Musical|Thriller,
+Crime|Drama|Musical,
+Crime|Drama|Horror|Thriller,
+Crime|Drama|Horror|Mystery|Thriller,serial killer
+Crime|Drama|Horror|Mystery,
+Crime|Drama|Horror,
+Crime|Drama|Film-Noir|Thriller,
+Crime|Drama|Film-Noir|Romance|Thriller,amnesia
+Crime|Drama|Film-Noir|Romance,
+Crime|Drama|Film-Noir|Mystery|Thriller,
+Crime|Drama|Film-Noir|Mystery,
+Crime|Drama|Film-Noir,
+Crime|Drama|Fantasy|Thriller,
+Crime|Drama|Fantasy|Mystery|Thriller,HORRIBLE ACTING
+Crime|Drama|Fantasy|Mystery|Thriller,interesting
+Crime|Drama|Fantasy|Horror|Thriller,
+Crime|Drama|Fantasy|Film-Noir|Mystery|Romance,
+Crime|Drama|Fantasy,
+Crime|Drama,
+Crime|Documentary|War,
+Crime|Documentary,
+Crime,
+Comedy|Western,
+Comedy|War|Western,
+Comedy|War,
+Comedy|Thriller,
+Comedy|Sci-Fi|War,
+Comedy|Sci-Fi|Thriller,
+Comedy|Sci-Fi,
+Comedy|Romance|Western,
+Comedy|Romance|Thriller,
+Comedy|Romance|Sci-Fi|Thriller,
+Comedy|Romance|Sci-Fi,
+Comedy|Romance,
+Comedy|Mystery|Thriller,
+Comedy|Mystery|Thriller,murder
+Comedy|Mystery|Thriller,In Netflix queue
+Comedy|Mystery|Sci-Fi,
+Comedy|Mystery|Romance|Thriller,
+Comedy|Mystery|Romance,radio
+Comedy|Mystery|Romance,
+Comedy|Mystery|Romance,show business
+Comedy|Mystery,
+Comedy|Musical|Western,
+Comedy|Musical|War,
+Comedy|Musical|Sci-Fi|Western,
+Comedy|Musical|Sci-Fi,
+Comedy|Musical|Romance|Western,Lonesome Polecat
+Comedy|Musical|Romance|Western,
+Comedy|Musical|Romance,
+Comedy|Musical,
+Comedy|Horror|Thriller,
+Comedy|Horror|Sci-Fi|Thriller,
+Comedy|Horror|Sci-Fi,
+Comedy|Horror|Romance|Thriller,
+Comedy|Horror|Romance,
+Comedy|Horror|Mystery|Thriller,
+Comedy|Horror|Mystery|Thriller,spoof
+Comedy|Horror|Mystery|Thriller,slasher
+Comedy|Horror|Mystery,
+Comedy|Horror|Musical|Sci-Fi,
+Comedy|Horror|Musical,
+Comedy|Horror|IMAX,
+Comedy|Horror,
+Comedy|Fantasy|Thriller,
+Comedy|Fantasy|Sci-Fi,
+Comedy|Fantasy|Romance|Sci-Fi,
+Comedy|Fantasy|Romance,
+Comedy|Fantasy|Mystery|Sci-Fi,
+Comedy|Fantasy|Mystery,
+Comedy|Fantasy|Musical,
+Comedy|Fantasy|Horror|Thriller,
+Comedy|Fantasy|Horror|Sci-Fi,
+Comedy|Fantasy|Horror|Musical|Thriller,
+Comedy|Fantasy|Horror,
+Comedy|Fantasy,
+Comedy|Drama|War,
+Comedy|Drama|Thriller,
+Comedy|Drama|Sci-Fi|War,
+Comedy|Drama|Sci-Fi|Thriller,
+Comedy|Drama|Sci-Fi,
+Comedy|Drama|Romance|Western,
+Comedy|Drama|Romance|War,
+Comedy|Drama|Romance|Thriller,
+Comedy|Drama|Romance|Sci-Fi,
+Comedy|Drama|Romance,
+Comedy|Drama|Mystery|Thriller,
+Comedy|Drama|Mystery|Romance,
+Comedy|Drama|Mystery,
+Comedy|Drama|Musical|Sci-Fi,joss whedon
+Comedy|Drama|Musical|Sci-Fi,parody
+Comedy|Drama|Musical|Sci-Fi,Neil Patrick Harris
+Comedy|Drama|Musical|Sci-Fi,Nathan Fillion
+Comedy|Drama|Musical|Romance,
+Comedy|Drama|Musical|IMAX,
+Comedy|Drama|Musical,
+Comedy|Drama|Horror|Sci-Fi|Thriller,
+Comedy|Drama|Horror,
+Comedy|Drama|Film-Noir,
+Comedy|Drama|Fantasy|Sci-Fi,
+Comedy|Drama|Fantasy|Romance|Thriller,overrated
+Comedy|Drama|Fantasy|Romance,
+Comedy|Drama|Fantasy|Mystery|Romance,
+Comedy|Drama|Fantasy|Mystery,
+Comedy|Drama|Fantasy,
+Comedy|Drama,
+Comedy|Documentary|Romance,
+Comedy|Documentary|Musical,
+Comedy|Documentary|Drama|Romance,
+Comedy|Documentary|Drama,McDonalds
+Comedy|Documentary|Drama,food
+Comedy|Documentary|Drama,
+Comedy|Documentary,
+Comedy|Crime|Thriller,
+Comedy|Crime|Sci-Fi,
+Comedy|Crime|Romance|Thriller,
+Comedy|Crime|Romance,
+Comedy|Crime|Mystery|Thriller,
+Comedy|Crime|Mystery|Romance|Thriller,heist
+Comedy|Crime|Mystery|Romance,Nick and Nora Charles
+Comedy|Crime|Mystery|Romance,
+Comedy|Crime|Mystery,
+Comedy|Crime|Musical|Mystery,
+Comedy|Crime|Musical,
+Comedy|Crime|Horror|Thriller,
+Comedy|Crime|Horror|Mystery|Thriller,
+Comedy|Crime|Horror,
+Comedy|Crime|Fantasy,
+Comedy|Crime|Drama|Western,
+Comedy|Crime|Drama|War,
+Comedy|Crime|Drama|Thriller,
+Comedy|Crime|Drama|Sci-Fi|Thriller,
+Comedy|Crime|Drama|Romance|Thriller,
+Comedy|Crime|Drama|Romance,
+Comedy|Crime|Drama|Mystery|Thriller,
+Comedy|Crime|Drama|Mystery|Romance,
+Comedy|Crime|Drama|Mystery,
+Comedy|Crime|Drama|Musical|Mystery|Romance,Nick and Nora Charles
+Comedy|Crime|Drama|Musical,court
+Comedy|Crime|Drama|Musical,murder
+Comedy|Crime|Drama|Musical,jazz
+Comedy|Crime|Drama|Horror|Mystery,
+Comedy|Crime|Drama|Horror,
+Comedy|Crime|Drama|Fantasy,
+Comedy|Crime|Drama,
+Comedy|Crime,
+Comedy,
+Children|Sci-Fi,
+Children|Musical|Mystery,
+Children|Musical,
+Children|Horror|Sci-Fi,
+Children|Horror|Mystery|Thriller,
+Children|Fantasy|Musical|Romance,
+Children|Fantasy|Musical,
+Children|Fantasy,
+Children|Drama|War,
+Children|Drama|Sci-Fi,aliens
+Children|Drama|Romance,
+Children|Drama|Mystery,
+Children|Drama|Musical,
+Children|Drama|Fantasy|Romance,Christmas
+Children|Drama|Fantasy|Romance,
+Children|Drama|Fantasy|Mystery|Thriller,carnival
+Children|Drama|Fantasy|Mystery|Thriller,Ray Bradbury
+Children|Drama|Fantasy|Mystery,
+Children|Drama|Fantasy,
+Children|Drama,
+Children|Documentary,
+Children|Crime|Drama,
+Children|Comedy|Western,
+Children|Comedy|Sci-Fi,
+Children|Comedy|Romance|Sci-Fi,
+Children|Comedy|Romance,
+Children|Comedy|Mystery,
+Children|Comedy|Musical|Romance,
+Children|Comedy|Musical,
+Children|Comedy|Fantasy|Sci-Fi,
+Children|Comedy|Fantasy|Romance,
+Children|Comedy|Fantasy|Musical,
+Children|Comedy|Fantasy|Horror,
+Children|Comedy|Fantasy,
+Children|Comedy|Drama|Mystery,
+Children|Comedy|Drama|Musical|Romance,
+Children|Comedy|Drama|Fantasy,
+Children|Comedy|Drama,
+Children|Comedy|Crime|Musical,
+Children|Comedy|Crime|Drama|Fantasy,saints
+Children|Comedy|Crime|Drama|Fantasy,religion
+Children|Comedy,
+Children,
+Animation|Sci-Fi|IMAX,
+Animation|Sci-Fi,
+Animation|Romance,
+Animation|Mystery|Sci-Fi,dreamlike
+Animation|Musical,Moses
+Animation|Musical,
+Animation|Musical,Bible
+Animation|Horror|Mystery|Thriller,
+Animation|Horror|Mystery,
+Animation|Fantasy|Thriller,
+Animation|Fantasy|Thriller,claymation
+Animation|Fantasy|Thriller,dark
+Animation|Fantasy|Thriller,dark fairy tale
+Animation|Fantasy|Thriller,creepy
+Animation|Fantasy|Thriller,Tim Burton
+Animation|Fantasy|Thriller,Surreal
+Animation|Fantasy|Sci-Fi|War,
+Animation|Fantasy|Sci-Fi|Thriller,
+Animation|Fantasy|Mystery,
+Animation|Fantasy|Musical|IMAX,
+Animation|Fantasy|Horror|Sci-Fi,
+Animation|Fantasy|Horror|Mystery,
+Animation|Fantasy|Horror,
+Animation|Fantasy,
+Animation|Drama|War,tragic
+Animation|Drama|War,orphans
+Animation|Drama|War,made me cry
+Animation|Drama|War,downbeat
+Animation|Drama|War,beautiful
+Animation|Drama|War,grim
+Animation|Drama|War,tear jerker
+Animation|Drama|War,poignant
+Animation|Drama|War,tragedy
+Animation|Drama|Sci-Fi|War,
+Animation|Drama|Sci-Fi|IMAX,claymation
+Animation|Drama|Sci-Fi|IMAX,free to download
+Animation|Drama|Sci-Fi|IMAX,creativity
+Animation|Drama|Sci-Fi|IMAX,imagination
+Animation|Drama|Sci-Fi|IMAX,social commentary
+Animation|Drama|Sci-Fi|IMAX,no dialogue
+Animation|Drama|Sci-Fi|IMAX,dystopia
+Animation|Drama|Sci-Fi,
+Animation|Drama|Romance|Sci-Fi,love
+Animation|Drama|Romance,
+Animation|Drama|Mystery|Sci-Fi|Thriller,
+Animation|Drama|Fantasy|Romance,
+Animation|Drama|Fantasy|Mystery,
+Animation|Drama|Fantasy,
+Animation|Drama,
+Animation|Documentary|Drama|War,
+Animation|Documentary,Henry Darger
+Animation|Documentary,Documentary
+Animation|Documentary,
+Animation|Documentary,Animation
+Animation|Crime|Drama,
+Animation|Comedy|War,
+Animation|Comedy|Sci-Fi,
+Animation|Comedy|Romance,
+Animation|Comedy|Musical,
+Animation|Comedy|Horror|Musical,
+Animation|Comedy|Horror|IMAX,
+Animation|Comedy|Fantasy|Sci-Fi,cult film
+Animation|Comedy|Fantasy|Sci-Fi,surreal
+Animation|Comedy|Fantasy|Sci-Fi,stylish
+Animation|Comedy|Fantasy|Sci-Fi,2D animation
+Animation|Comedy|Fantasy|Musical|Romance,Johnny Depp
+Animation|Comedy|Fantasy|Musical|Romance,animation
+Animation|Comedy|Fantasy|Musical|Romance,gothic
+Animation|Comedy|Fantasy|Musical|Romance,Tim Burton
+Animation|Comedy|Fantasy|Musical|Romance,visually appealing
+Animation|Comedy|Fantasy|Musical|Romance,06 Oscar Nominated Best Movie - Animation
+Animation|Comedy|Fantasy|Musical|Romance,helena bonham carter
+Animation|Comedy|Fantasy|Musical,
+Animation|Comedy|Fantasy,
+Animation|Comedy|Drama|Romance|Sci-Fi,
+Animation|Comedy|Drama|Romance,
+Animation|Comedy|Drama|Fantasy|Sci-Fi,surreal
+Animation|Comedy|Drama|Fantasy|Sci-Fi,
+Animation|Comedy|Drama|Fantasy|Sci-Fi,moving
+Animation|Comedy|Drama|Fantasy|Sci-Fi,weird
+Animation|Comedy|Drama|Fantasy|Sci-Fi,philosopical
+Animation|Comedy|Drama|Fantasy,
+Animation|Comedy|Drama,
+Animation|Comedy,
+Animation|Children|Mystery,
+Animation|Children|Musical|IMAX,
+Animation|Children|Musical,
+Animation|Children|Fantasy|War,
+Animation|Children|Fantasy|Mystery,
+Animation|Children|Fantasy|Musical|Romance|IMAX,Disney
+Animation|Children|Fantasy|Musical|Romance,Disney
+Animation|Children|Fantasy|Musical|Romance,
+Animation|Children|Fantasy|Musical,Disney
+Animation|Children|Fantasy|Musical,
+Animation|Children|Fantasy|IMAX,
+Animation|Children|Fantasy,
+Animation|Children|Drama|Musical|Romance,
+Animation|Children|Drama|Musical,Disney
+Animation|Children|Drama|Fantasy|Musical,Disney
+Animation|Children|Drama|Fantasy|IMAX,
+Animation|Children|Drama|Fantasy,anime
+Animation|Children|Drama,inspirational
+Animation|Children|Comedy|Romance,
+Animation|Children|Comedy|Musical|Sci-Fi,
+Animation|Children|Comedy|Musical|Romance,
+Animation|Children|Comedy|Musical,
+Animation|Children|Comedy|IMAX,
+Animation|Children|Comedy|Horror,
+Animation|Children|Comedy|Fantasy|Musical|Romance|IMAX,
+Animation|Children|Comedy|Fantasy|Musical|Romance,
+Animation|Children|Comedy|Fantasy|Musical,
+Animation|Children|Comedy|Fantasy,
+Animation|Children|Comedy|Drama|Romance,
+Animation|Children|Comedy|Drama|Fantasy,
+Animation|Children|Comedy|Drama,
+Animation|Children|Comedy|Crime,
+Animation|Children|Comedy|Crime,Aardman
+Animation|Children|Comedy,
+Animation|Children,
+Animation,
+Adventure|Western,
+Adventure|War|Western,
+Adventure|War,
+Adventure|Thriller|Western,
+Adventure|Thriller,
+Adventure|Sci-Fi|Thriller,
+Adventure|Sci-Fi,
+Adventure|Romance|Thriller,
+Adventure|Romance|Sci-Fi|IMAX,dystopia
+Adventure|Romance|Sci-Fi|IMAX,plot holes
+Adventure|Romance|Sci-Fi|IMAX,scifi
+Adventure|Romance|Sci-Fi|IMAX,bad writing
+Adventure|Romance|Sci-Fi|IMAX,predictable
+Adventure|Romance|Sci-Fi|IMAX,new society
+Adventure|Romance|Sci-Fi|IMAX,anti-intellectual
+Adventure|Romance|Sci-Fi|IMAX,unintelligent
+Adventure|Romance|Sci-Fi,
+Adventure|Romance,
+Adventure|Mystery|Thriller,
+Adventure|Mystery|Sci-Fi|Thriller,
+Adventure|Horror|Sci-Fi,
+Adventure|Film-Noir|Sci-Fi|Thriller,amnesia
+Adventure|Fantasy|Thriller|IMAX,Magic
+Adventure|Fantasy|Thriller|IMAX,Wizards
+Adventure|Fantasy|Thriller,
+Adventure|Fantasy|Sci-Fi,
+Adventure|Fantasy|Romance|Sci-Fi|Thriller,
+Adventure|Fantasy|Romance,
+Adventure|Fantasy|Mystery|Romance|IMAX,
+Adventure|Fantasy|Musical|Romance,
+Adventure|Fantasy|Musical,
+Adventure|Fantasy|IMAX,
+Adventure|Fantasy,
+Adventure|Drama|Western,
+Adventure|Drama|War|Western,
+Adventure|Drama|War,
+Adventure|Drama|Thriller|IMAX,suspense
+Adventure|Drama|Thriller,
+Adventure|Drama|Sci-Fi|Thriller,
+Adventure|Drama|Sci-Fi,
+Adventure|Drama|Romance|War,
+Adventure|Drama|Romance|Thriller|War,
+Adventure|Drama|Romance|Sci-Fi,
+Adventure|Drama|Romance,
+Adventure|Drama|Mystery|Thriller,
+Adventure|Drama|Mystery,
+Adventure|Drama|IMAX,
+Adventure|Drama|IMAX,space
+Adventure|Drama|IMAX,moon
+Adventure|Drama|IMAX,India
+Adventure|Drama|IMAX,NASA
+Adventure|Drama|IMAX,cinematography
+Adventure|Drama|IMAX,surreal
+Adventure|Drama|Horror|Thriller,
+Adventure|Drama|Horror|Sci-Fi|Thriller,
+Adventure|Drama|Horror|Mystery|Thriller,
+Adventure|Drama|Fantasy|Sci-Fi,
+Adventure|Drama|Fantasy|Romance|IMAX,
+Adventure|Drama|Fantasy|Romance,
+Adventure|Drama|Fantasy|Mystery|Sci-Fi,kidnapping
+Adventure|Drama|Fantasy|IMAX,
+Adventure|Drama|Fantasy|Horror|Sci-Fi,
+Adventure|Drama|Fantasy,
+Adventure|Drama,
+Adventure|Documentary|Western,
+Adventure|Documentary|IMAX,
+Adventure|Documentary,mountain climbing
+Adventure|Documentary,
+Adventure|Crime|Thriller,
+Adventure|Crime|Drama|Thriller,racism
+Adventure|Crime|Drama|Romance,
+Adventure|Crime|Drama,
+Adventure|Comedy|Western,
+Adventure|Comedy|War,
+Adventure|Comedy|Thriller,
+Adventure|Comedy|Sci-Fi|Western,
+Adventure|Comedy|Sci-Fi|Thriller,
+Adventure|Comedy|Sci-Fi,
+Adventure|Comedy|Romance|War,missionary
+Adventure|Comedy|Romance|War,
+Adventure|Comedy|Romance,
+Adventure|Comedy|Mystery|Romance,
+Adventure|Comedy|Mystery,
+Adventure|Comedy|Musical|Sci-Fi,quirky
+Adventure|Comedy|Musical,
+Adventure|Comedy|Horror|Romance,
+Adventure|Comedy|Horror,
+Adventure|Comedy|Fantasy|Sci-Fi,time travel
+Adventure|Comedy|Fantasy|Romance|IMAX,
+Adventure|Comedy|Fantasy|Romance,
+Adventure|Comedy|Fantasy|Musical,fairy tales
+Adventure|Comedy|Fantasy|Musical,In Netflix queue
+Adventure|Comedy|Fantasy|Horror,
+Adventure|Comedy|Fantasy,
+Adventure|Comedy|Drama|Romance,
+Adventure|Comedy|Drama|Fantasy|Romance,
+Adventure|Comedy|Drama|Fantasy|Mystery|Sci-Fi|Thriller,
+Adventure|Comedy|Drama|Fantasy,
+Adventure|Comedy|Drama,
+Adventure|Comedy|Documentary,
+Adventure|Comedy|Crime|Thriller,
+Adventure|Comedy|Crime|Romance,con artists
+Adventure|Comedy|Crime|Romance,Mark Ruffalo
+Adventure|Comedy|Crime|Romance,quirky
+Adventure|Comedy|Crime|Romance,Rachel Weisz
+Adventure|Comedy|Crime|Romance,interesting characters
+Adventure|Comedy|Crime|Romance,funny
+Adventure|Comedy|Crime|Romance,crime
+Adventure|Comedy|Crime|Romance,Adrien Brody
+Adventure|Comedy|Crime|Romance,off-beat comedy
+Adventure|Comedy|Crime|Mystery,
+Adventure|Comedy|Crime|Drama|Romance,crime
+Adventure|Comedy|Crime|Drama|Mystery|Thriller,
+Adventure|Comedy|Crime,
+Adventure|Comedy,
+Adventure|Children|Sci-Fi,
+Adventure|Children|Romance,
+Adventure|Children|Musical,
+Adventure|Children|Fantasy|Western,
+Adventure|Children|Fantasy|Sci-Fi|Thriller,
+Adventure|Children|Fantasy|Sci-Fi,
+Adventure|Children|Fantasy|Musical,Dorothy
+Adventure|Children|Fantasy|Musical,Toto
+Adventure|Children|Fantasy|Musical,
+Adventure|Children|Fantasy,
+Adventure|Children|Drama|Sci-Fi,
+Adventure|Children|Drama|Fantasy|IMAX,
+Adventure|Children|Drama|Fantasy,
+Adventure|Children|Drama,
+Adventure|Children|Comedy|Sci-Fi,
+Adventure|Children|Comedy|Romance|Sci-Fi,enjoyable
+Adventure|Children|Comedy|Mystery,
+Adventure|Children|Comedy|Mystery,children
+Adventure|Children|Comedy|Musical,muppets
+Adventure|Children|Comedy|Musical,
+Adventure|Children|Comedy|Fantasy|Sci-Fi,Disney
+Adventure|Children|Comedy|Fantasy|Romance,
+Adventure|Children|Comedy|Fantasy|Mystery,
+Adventure|Children|Comedy|Fantasy|Musical,
+Adventure|Children|Comedy|Fantasy|IMAX,roald dahl
+Adventure|Children|Comedy|Fantasy,
+Adventure|Children|Comedy|Drama|Fantasy|Sci-Fi,
+Adventure|Children|Comedy|Drama,
+Adventure|Children|Comedy,
+Adventure|Children,
+Adventure|Animation|Sci-Fi,
+Adventure|Animation|Romance,
+Adventure|Animation|Fantasy|Sci-Fi,sci-fi
+Adventure|Animation|Fantasy|Sci-Fi,
+Adventure|Animation|Fantasy|Romance,06 Oscar Nominated Best Movie - Animation
+Adventure|Animation|Fantasy|Romance,Hayao Miyazaki
+Adventure|Animation|Fantasy|Romance,Studio Ghibli
+Adventure|Animation|Fantasy|Romance,In Netflix queue
+Adventure|Animation|Fantasy|Romance,anime
+Adventure|Animation|Fantasy|Romance,fantasy world
+Adventure|Animation|Fantasy|IMAX,
+Adventure|Animation|Fantasy|Horror|Sci-Fi,
+Adventure|Animation|Fantasy,
+Adventure|Animation|Fantasy,anime
+Adventure|Animation|Drama|Horror,abstract
+Adventure|Animation|Drama|Horror,dark
+Adventure|Animation|Drama|Horror,psychedelic
+Adventure|Animation|Drama|Horror,surreal
+Adventure|Animation|Drama|Fantasy|Sci-Fi,
+Adventure|Animation|Drama,
+Adventure|Animation|Comedy|Sci-Fi,
+Adventure|Animation|Comedy|Fantasy|Romance|Sci-Fi,
+Adventure|Animation|Comedy|Fantasy|Romance,In Netflix queue
+Adventure|Animation|Comedy|Fantasy|Musical|Romance,
+Adventure|Animation|Comedy|Fantasy|Musical,
+Adventure|Animation|Comedy|Fantasy|IMAX,
+Adventure|Animation|Comedy|Fantasy,
+Adventure|Animation|Comedy|Crime,
+Adventure|Animation|Comedy,
+Adventure|Animation|Children|Western,
+Adventure|Animation|Children|Sci-Fi|IMAX,
+Adventure|Animation|Children|Sci-Fi,
+Adventure|Animation|Children|Romance|Sci-Fi,last man on earth
+Adventure|Animation|Children|Romance|Sci-Fi,Post apocalyptic
+Adventure|Animation|Children|Romance|Sci-Fi,love story
+Adventure|Animation|Children|Romance|Sci-Fi,social commentary
+Adventure|Animation|Children|Musical|Western,
+Adventure|Animation|Children|Musical|Romance,
+Adventure|Animation|Children|Musical,
+Adventure|Animation|Children|Fantasy|Sci-Fi,
+Adventure|Animation|Children|Fantasy|Musical|Romance,
+Adventure|Animation|Children|Fantasy|Musical,
+Adventure|Animation|Children|Fantasy|IMAX,
+Adventure|Animation|Children|Fantasy,
+Adventure|Animation|Children|Drama|Sci-Fi,animation
+Adventure|Animation|Children|Drama|Sci-Fi,robots
+Adventure|Animation|Children|Drama|Musical|IMAX,Disney
+Adventure|Animation|Children|Drama|Musical,
+Adventure|Animation|Children|Drama|Fantasy,beautiful
+Adventure|Animation|Children|Drama|Fantasy,
+Adventure|Animation|Children|Drama|Fantasy,anime
+Adventure|Animation|Children|Drama|Fantasy,atmospheric
+Adventure|Animation|Children|Drama,dogs
+Adventure|Animation|Children|Drama,bittersweet
+Adventure|Animation|Children|Drama,cartoon
+Adventure|Animation|Children|Drama,
+Adventure|Animation|Children|Drama,Pixar
+Adventure|Animation|Children|Drama,adventure
+Adventure|Animation|Children|Drama,Bechdel Test:Fail
+Adventure|Animation|Children|Drama,touching
+Adventure|Animation|Children|Drama,computer animation
+Adventure|Animation|Children|Drama,heartbreaking
+Adventure|Animation|Children|Drama,mice
+Adventure|Animation|Children|Drama,divorce
+Adventure|Animation|Children|Drama,emotional
+Adventure|Animation|Children|Drama,children
+Adventure|Animation|Children|Drama,dreams
+Adventure|Animation|Children|Crime|Drama,
+Adventure|Animation|Children|Comedy|Sci-Fi,
+Adventure|Animation|Children|Comedy|Sci-Fi,moon
+Adventure|Animation|Children|Comedy|Musical|Romance,ogres
+Adventure|Animation|Children|Comedy|Musical,
+Adventure|Animation|Children|Comedy|IMAX,
+Adventure|Animation|Children|Comedy|Fantasy|War,
+Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi|IMAX,
+Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi,Bugs Bunny
+Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi,
+Adventure|Animation|Children|Comedy|Fantasy|Romance,
+Adventure|Animation|Children|Comedy|Fantasy|Musical|Romance,
+Adventure|Animation|Children|Comedy|Fantasy|IMAX,
+Adventure|Animation|Children|Comedy|Fantasy,
+Adventure|Animation|Children|Comedy|Drama|Romance,
+Adventure|Animation|Children|Comedy|Drama|Musical|Romance,
+Adventure|Animation|Children|Comedy|Drama|Fantasy,
+Adventure|Animation|Children|Comedy|Crime|Fantasy|Mystery,live action/animation
+Adventure|Animation|Children|Comedy|Crime,
+Adventure|Animation|Children|Comedy,
+Adventure|Animation|Children,
+Adventure|Animation,
+Adventure|Animation,trippy
+Adventure|Animation,philosophical
+Adventure,
+Action|Western,
+Action|War,
+Action|Thriller|Western,
+Action|Thriller|War,
+Action|Thriller,
+Action|Sci-Fi|War,
+Action|Sci-Fi|Thriller|Western|IMAX,
+Action|Sci-Fi|Thriller|Western,
+Action|Sci-Fi|Thriller|IMAX,
+Action|Sci-Fi|Thriller,
+Action|Sci-Fi|IMAX,
+Action|Sci-Fi,
+Action|Romance|Western,
+Action|Romance|War|Western,James Fennimore Cooper
+Action|Romance|War|Western,Hawkeye
+Action|Romance|Thriller,
+Action|Romance|Thriller,bus
+Action|Romance|Sci-Fi|Thriller,space
+Action|Romance|Sci-Fi|Thriller,
+Action|Romance,
+Action|Romance,Navy
+Action|Romance,predictable
+Action|Mystery|Thriller,
+Action|Mystery|Sci-Fi|Thriller,
+Action|Mystery|Sci-Fi,action
+Action|Mystery|Sci-Fi,survival
+Action|Mystery|Sci-Fi,Klingons
+Action|Mystery|Sci-Fi,weak plot
+Action|Mystery|Sci-Fi,plot holes
+Action|Mystery|Sci-Fi,unexplained
+Action|Mystery|Sci-Fi,dystopia
+Action|Mystery|Sci-Fi,post-apocalyptic
+Action|Mystery|Sci-Fi,thriller
+Action|Mystery,
+Action|IMAX,
+Action|Horror|Thriller,
+Action|Horror|Sci-Fi|War,
+Action|Horror|Sci-Fi|Thriller|IMAX,vampire
+Action|Horror|Sci-Fi|Thriller|IMAX,alone in the world
+Action|Horror|Sci-Fi|Thriller|IMAX,post-apocalyptic
+Action|Horror|Sci-Fi|Thriller|IMAX,apocalypse
+Action|Horror|Sci-Fi|Thriller|IMAX,
+Action|Horror|Sci-Fi|Thriller|IMAX,last man on earth
+Action|Horror|Sci-Fi|Thriller|IMAX,religion
+Action|Horror|Sci-Fi|Thriller|IMAX,Post apocalyptic
+Action|Horror|Sci-Fi|Thriller|IMAX,based on a book
+Action|Horror|Sci-Fi|Thriller|IMAX,plot holes
+Action|Horror|Sci-Fi|Thriller,
+Action|Horror|Sci-Fi|IMAX,
+Action|Horror|Sci-Fi,
+Action|Horror|Mystery|Thriller,
+Action|Horror|Mystery|Sci-Fi,
+Action|Horror,
+Action|Fantasy|Western,
+Action|Fantasy|War|IMAX,
+Action|Fantasy|Thriller|IMAX,
+Action|Fantasy|Thriller,
+Action|Fantasy|Sci-Fi|Thriller|War,
+Action|Fantasy|Sci-Fi|Thriller,
+Action|Fantasy|Sci-Fi|IMAX,
+Action|Fantasy|Sci-Fi,
+Action|Fantasy|Mystery,
+Action|Fantasy|Horror|Thriller,
+Action|Fantasy|Horror|Sci-Fi|Thriller,
+Action|Fantasy|Horror|Romance,
+Action|Fantasy|Horror|Mystery|Thriller,
+Action|Fantasy|Horror|Mystery|Sci-Fi|Thriller,
+Action|Fantasy|Horror|IMAX,
+Action|Fantasy|Horror,
+Action|Fantasy,
+Action|Drama|Western,Soundtrack
+Action|Drama|War|Western,
+Action|Drama|War|IMAX,
+Action|Drama|War,
+Action|Drama|Thriller|Western,
+Action|Drama|Thriller|War,
+Action|Drama|Thriller|IMAX,
+Action|Drama|Thriller,
+Action|Drama|Sci-Fi|Thriller,
+Action|Drama|Sci-Fi|IMAX,
+Action|Drama|Sci-Fi,
+Action|Drama|Romance|Western,
+Action|Drama|Romance|War,
+Action|Drama|Romance|Thriller,
+Action|Drama|Romance|Sci-Fi,Star Trek
+Action|Drama|Romance|Sci-Fi,cameo:Whoopi Goldberg
+Action|Drama|Romance|Sci-Fi,space opera
+Action|Drama|Romance,
+Action|Drama|Mystery|Thriller,
+Action|Drama|Mystery|Sci-Fi|Thriller|IMAX,
+Action|Drama|Mystery|Sci-Fi|Thriller,
+Action|Drama|Mystery|Romance|Thriller,
+Action|Drama|Mystery,
+Action|Drama|IMAX,
+Action|Drama|Horror|Thriller,
+Action|Drama|Horror|Sci-Fi|Thriller,
+Action|Drama|Horror|IMAX,
+Action|Drama|Horror,
+Action|Drama|Fantasy|Sci-Fi,
+Action|Drama|Fantasy|Horror|Mystery|Sci-Fi|Thriller,
+Action|Drama|Fantasy,
+Action|Drama,
+Action|Documentary|Drama|Thriller,
+Action|Crime|Thriller|Western,
+Action|Crime|Thriller|IMAX,
+Action|Crime|Thriller,
+Action|Crime|Sci-Fi|Thriller,
+Action|Crime|Sci-Fi|IMAX,
+Action|Crime|Sci-Fi,
+Action|Crime|Romance|Thriller,
+Action|Crime|Mystery|Thriller,
+Action|Crime|Mystery|Sci-Fi|Thriller,future
+Action|Crime|Mystery|Sci-Fi|Thriller,conspiracy
+Action|Crime|Mystery|Romance|Thriller,
+Action|Crime|Mystery,
+Action|Crime|IMAX,
+Action|Crime|Horror|Thriller,
+Action|Crime|Horror|Sci-Fi|Thriller,
+Action|Crime|Horror|Mystery|Thriller,
+Action|Crime|Horror,
+Action|Crime|Film-Noir|Mystery|Thriller,cult
+Action|Crime|Film-Noir,
+Action|Crime|Fantasy|Thriller,
+Action|Crime|Fantasy|Sci-Fi|Thriller,
+Action|Crime|Fantasy,
+Action|Crime|Drama|Western,Christian Bale
+Action|Crime|Drama|War,Gulf War
+Action|Crime|Drama|Thriller|War,wapendrama
+Action|Crime|Drama|Thriller|IMAX,
+Action|Crime|Drama|Thriller,
+Action|Crime|Drama|Sci-Fi|Thriller,
+Action|Crime|Drama|Sci-Fi,
+Action|Crime|Drama|Mystery|Thriller,
+Action|Crime|Drama|Mystery|Sci-Fi|Thriller|IMAX,thought-provoking
+Action|Crime|Drama|Mystery|Sci-Fi|Thriller,
+Action|Crime|Drama|IMAX,dark
+Action|Crime|Drama|IMAX,superhero
+Action|Crime|Drama|IMAX,gritty
+Action|Crime|Drama|IMAX,
+Action|Crime|Drama|IMAX,psychology
+Action|Crime|Drama|Horror|Thriller,Hannibal Lecter
+Action|Crime|Drama|Horror|Thriller,serial killer
+Action|Crime|Drama|Horror,
+Action|Crime|Drama,
+Action|Crime,
+Action|Comedy|Western,
+Action|Comedy|War,
+Action|Comedy|Thriller,
+Action|Comedy|Sci-Fi|Western,
+Action|Comedy|Sci-Fi|Thriller,
+Action|Comedy|Sci-Fi|IMAX,
+Action|Comedy|Sci-Fi,
+Action|Comedy|Romance|War,
+Action|Comedy|Romance|Thriller,
+Action|Comedy|Romance,
+Action|Comedy|Musical,Saturday Night Live
+Action|Comedy|Musical,
+Action|Comedy|IMAX,
+Action|Comedy|Horror|Thriller,
+Action|Comedy|Horror|Sci-Fi|Thriller|Western,
+Action|Comedy|Horror|Sci-Fi,
+Action|Comedy|Horror|Musical,
+Action|Comedy|Horror,
+Action|Comedy|Fantasy|Thriller,
+Action|Comedy|Fantasy|Sci-Fi,ridiculous
+Action|Comedy|Fantasy|Sci-Fi,silly
+Action|Comedy|Fantasy|Sci-Fi,funny
+Action|Comedy|Fantasy|Musical|Romance,stylized
+Action|Comedy|Fantasy|Musical|Romance,geeky
+Action|Comedy|Fantasy|Musical|Romance,Michael Cera
+Action|Comedy|Fantasy|Musical|Romance,video games
+Action|Comedy|Fantasy|IMAX,Robin Williams
+Action|Comedy|Fantasy|IMAX,Ben Stiller
+Action|Comedy|Fantasy|Horror|Thriller,
+Action|Comedy|Fantasy|Horror,
+Action|Comedy|Fantasy,superhero
+Action|Comedy|Fantasy,
+Action|Comedy|Drama|War,
+Action|Comedy|Drama|Thriller,
+Action|Comedy|Drama|Romance,
+Action|Comedy|Drama|Horror|Thriller,
+Action|Comedy|Drama|Horror,
+Action|Comedy|Drama,
+Action|Comedy|Documentary,
+Action|Comedy|Crime|Western,
+Action|Comedy|Crime|Thriller,
+Action|Comedy|Crime|Romance,
+Action|Comedy|Crime|Mystery,british comedy
+Action|Comedy|Crime|Horror,funny
+Action|Comedy|Crime|Horror,Comedy
+Action|Comedy|Crime|Horror,Rachel McAdams
+Action|Comedy|Crime|Fantasy|Thriller|IMAX,
+Action|Comedy|Crime|Fantasy|Thriller,
+Action|Comedy|Crime|Fantasy,
+Action|Comedy|Crime|Drama|Thriller,
+Action|Comedy|Crime|Drama|Sci-Fi,spying
+Action|Comedy|Crime|Drama|Horror|Thriller,
+Action|Comedy|Crime|Drama,
+Action|Comedy|Crime,
+Action|Comedy,
+Action|Children|Sci-Fi|IMAX,
+Action|Children|Romance,
+Action|Children|Fantasy,
+Action|Children|Drama,
+Action|Children|Comedy|Fantasy|Sci-Fi,
+Action|Children|Comedy,
+Action|Children,
+Action|Animation|Sci-Fi|Thriller,amazing artwork
+Action|Animation|Sci-Fi|Thriller,
+Action|Animation|Sci-Fi|Thriller,anime
+Action|Animation|Sci-Fi|Thriller,sci-fi
+Action|Animation|Sci-Fi,
+Action|Animation|Mystery|Sci-Fi,Recap
+Action|Animation|Mystery|IMAX,
+Action|Animation|Mystery,
+Action|Animation|Horror,
+Action|Animation|Film-Noir|Sci-Fi|Thriller,
+Action|Animation|Fantasy|Sci-Fi,
+Action|Animation|Fantasy|IMAX,
+Action|Animation|Fantasy,
+Action|Animation|Drama|Sci-Fi|Thriller,
+Action|Animation|Drama|Sci-Fi,
+Action|Animation|Drama|Fantasy|Sci-Fi,mecha
+Action|Animation|Drama|Fantasy|Sci-Fi,psychology
+Action|Animation|Drama|Fantasy|Sci-Fi,end of the world
+Action|Animation|Drama|Fantasy|Sci-Fi,anime
+Action|Animation|Drama|Fantasy|Sci-Fi,epic
+Action|Animation|Drama,
+Action|Animation|Crime|Thriller,
+Action|Animation|Crime|Sci-Fi|Thriller,
+Action|Animation|Crime|Sci-Fi,
+Action|Animation|Crime|Drama|Film-Noir|Mystery|Sci-Fi|Thriller,
+Action|Animation|Crime|Drama,
+Action|Animation|Crime,
+Action|Animation|Comedy|Sci-Fi,
+Action|Animation|Comedy|Sci-Fi,remaster
+Action|Animation|Comedy|Sci-Fi,anime
+Action|Animation|Comedy|Sci-Fi,comedy
+Action|Animation|Comedy|Sci-Fi,gintama
+Action|Animation|Comedy|Romance|Sci-Fi,
+Action|Animation|Comedy|Horror|Thriller,Narrative pisstake
+Action|Animation|Comedy|Horror,
+Action|Animation|Comedy|Fantasy,
+Action|Animation|Comedy|Crime|Drama|Romance|Thriller,
+Action|Animation|Comedy,
+Action|Animation|Children|Sci-Fi,
+Action|Animation|Children|Fantasy,
+Action|Animation|Children|Crime,
+Action|Animation|Children|Comedy|Sci-Fi|IMAX,
+Action|Animation|Children|Comedy|Musical,
+Action|Animation|Children|Comedy|IMAX,
+Action|Animation|Children|Comedy,
+Action|Animation|Children,
+Action|Animation,
+Action|Adventure|Western|IMAX,
+Action|Adventure|Western,cattle drive
+Action|Adventure|Western,spaghetti western
+Action|Adventure|War,
+Action|Adventure|Thriller|War,
+Action|Adventure|Thriller|IMAX,
+Action|Adventure|Thriller,
+Action|Adventure|Sci-Fi|War|IMAX,
+Action|Adventure|Sci-Fi|Thriller|War,
+Action|Adventure|Sci-Fi|Thriller|IMAX,
+Action|Adventure|Sci-Fi|Thriller,
+Action|Adventure|Sci-Fi|IMAX,
+Action|Adventure|Sci-Fi,
+Action|Adventure|Romance|Thriller,
+Action|Adventure|Romance|Thriller,Disaster
+Action|Adventure|Romance|Sci-Fi,
+Action|Adventure|Romance,
+Action|Adventure|Mystery|Thriller,based on a TV show
+Action|Adventure|Mystery|Thriller,
+Action|Adventure|Mystery|Sci-Fi,Michael Crichton
+Action|Adventure|Mystery|Romance|Thriller,imdb top 250
+Action|Adventure|Mystery|Romance|Thriller,Mount Rushmore
+Action|Adventure|Mystery|Romance|Thriller,Alfred Hitchcock
+Action|Adventure|Horror|Sci-Fi|Thriller,
+Action|Adventure|Horror|Sci-Fi,space
+Action|Adventure|Horror|Mystery|Sci-Fi|Thriller,
+Action|Adventure|Horror,
+Action|Adventure|Fantasy|War,
+Action|Adventure|Fantasy|Thriller,
+Action|Adventure|Fantasy|Sci-Fi|IMAX,
+Action|Adventure|Fantasy|Sci-Fi|IMAX,Amy Adams
+Action|Adventure|Fantasy|Sci-Fi|IMAX,superhero
+Action|Adventure|Fantasy|Sci-Fi,
+Action|Adventure|Fantasy|Romance|IMAX,
+Action|Adventure|Fantasy|Romance,
+Action|Adventure|Fantasy|Mystery,
+Action|Adventure|Fantasy|IMAX,
+Action|Adventure|Fantasy|Horror|Thriller,
+Action|Adventure|Fantasy|Horror,
+Action|Adventure|Fantasy,
+Action|Adventure|Drama|Western,
+Action|Adventure|Drama|Western,Cold
+Action|Adventure|Drama|War,
+Action|Adventure|Drama|Thriller|Western,
+Action|Adventure|Drama|Thriller|IMAX,
+Action|Adventure|Drama|Thriller,
+Action|Adventure|Drama|Sci-Fi|Thriller,
+Action|Adventure|Drama|Sci-Fi,
+Action|Adventure|Drama|Romance|War,
+Action|Adventure|Drama|Romance|Thriller|Western,
+Action|Adventure|Drama|Romance|Thriller,
+Action|Adventure|Drama|Romance,
+Action|Adventure|Drama|Mystery|Thriller,
+Action|Adventure|Drama|Fantasy|Thriller,
+Action|Adventure|Drama|Fantasy|Thriller,big budget
+Action|Adventure|Drama|Fantasy|Romance|Sci-Fi|Thriller,
+Action|Adventure|Drama|Fantasy|Romance,
+Action|Adventure|Drama|Fantasy|Mystery|IMAX,
+Action|Adventure|Drama|Fantasy|IMAX,
+Action|Adventure|Drama|Fantasy,
+Action|Adventure|Drama,
+Action|Adventure|Crime|Thriller,
+Action|Adventure|Crime|Sci-Fi|Thriller,
+Action|Adventure|Crime|IMAX,Christian Bale
+Action|Adventure|Crime|IMAX,Anne Hathaway
+Action|Adventure|Crime|IMAX,superhero
+Action|Adventure|Crime|IMAX,political commentary
+Action|Adventure|Crime|IMAX,comic book
+Action|Adventure|Crime|IMAX,great ending
+Action|Adventure|Crime|IMAX,Morgan Freeman
+Action|Adventure|Crime|IMAX,Christopher Nolan
+Action|Adventure|Crime|Horror|Thriller,
+Action|Adventure|Crime|Drama|Thriller|War,corruption
+Action|Adventure|Crime|Drama|Thriller|War,Leonardo DiCaprio
+Action|Adventure|Crime|Drama|Thriller|War,Jennifer Connelly
+Action|Adventure|Crime|Drama|Thriller|War,justice
+Action|Adventure|Crime|Drama|Thriller|War,Africa
+Action|Adventure|Crime|Drama|Thriller,photography
+Action|Adventure|Crime|Drama|Thriller,not seen
+Action|Adventure|Crime|Drama|Thriller,crime
+Action|Adventure|Crime|Drama|Thriller,multiple storylines
+Action|Adventure|Crime|Drama|Thriller,true story
+Action|Adventure|Crime|Drama|Thriller,violence
+Action|Adventure|Crime|Drama|Romance|Thriller,
+Action|Adventure|Crime|Drama,
+Action|Adventure|Crime,
+Action|Adventure|Comedy|Western,
+Action|Adventure|Comedy|War,
+Action|Adventure|Comedy|Thriller,
+Action|Adventure|Comedy|Sci-Fi|Thriller,
+Action|Adventure|Comedy|Sci-Fi|IMAX,
+Action|Adventure|Comedy|Sci-Fi,
+Action|Adventure|Comedy|Romance|Thriller,spies
+Action|Adventure|Comedy|Romance|Thriller,Angelina Jolie
+Action|Adventure|Comedy|Romance|Thriller,heroine in tight suit
+Action|Adventure|Comedy|Romance|Thriller,adventure
+Action|Adventure|Comedy|Romance,
+Action|Adventure|Comedy|Horror,
+Action|Adventure|Comedy|Fantasy|Sci-Fi|Thriller,
+Action|Adventure|Comedy|Fantasy|Sci-Fi,
+Action|Adventure|Comedy|Fantasy|Romance,Inigo Montoya
+Action|Adventure|Comedy|Fantasy|Romance,
+Action|Adventure|Comedy|Fantasy|Romance,six-fingered man
+Action|Adventure|Comedy|Fantasy|Mystery,
+Action|Adventure|Comedy|Fantasy|Horror|Thriller,
+Action|Adventure|Comedy|Fantasy|Horror,
+Action|Adventure|Comedy|Fantasy,
+Action|Adventure|Comedy|Drama|War,
+Action|Adventure|Comedy|Drama|Thriller,
+Action|Adventure|Comedy|Drama|Romance|War,
+Action|Adventure|Comedy|Drama|Romance|Thriller,
+Action|Adventure|Comedy|Drama|Romance,
+Action|Adventure|Comedy|Drama|Fantasy|Thriller,
+Action|Adventure|Comedy|Drama,
+Action|Adventure|Comedy|Documentary|Fantasy,
+Action|Adventure|Comedy|Crime|Thriller,
+Action|Adventure|Comedy|Crime|Romance|Thriller,
+Action|Adventure|Comedy|Crime|Mystery|Thriller,
+Action|Adventure|Comedy|Crime|Fantasy,bad script
+Action|Adventure|Comedy|Crime|Fantasy,Charlize Theron
+Action|Adventure|Comedy|Crime|Fantasy,Will Smith
+Action|Adventure|Comedy|Crime|Drama|Film-Noir|Horror|Mystery|Thriller|Western,
+Action|Adventure|Comedy|Crime|Drama,
+Action|Adventure|Comedy|Crime,
+Action|Adventure|Comedy,
+Action|Adventure|Children|Sci-Fi,Emilia Clarke
+Action|Adventure|Children|Sci-Fi,star wars
+Action|Adventure|Children|Mystery|Sci-Fi,
+Action|Adventure|Children|IMAX,
+Action|Adventure|Children|Fantasy|Mystery|Thriller,
+Action|Adventure|Children|Fantasy,
+Action|Adventure|Children|Drama,martial arts
+Action|Adventure|Children|Crime|Mystery|Thriller,
+Action|Adventure|Children|Comedy|Sci-Fi,
+Action|Adventure|Children|Comedy|Mystery,
+Action|Adventure|Children|Comedy|Fantasy|Sci-Fi,
+Action|Adventure|Children|Comedy|Fantasy,
+Action|Adventure|Children|Comedy|Crime,
+Action|Adventure|Children|Comedy,
+Action|Adventure|Children,
+Action|Adventure|Animation|Sci-Fi|Thriller,
+Action|Adventure|Animation|Sci-Fi,
+Action|Adventure|Animation|Horror|Sci-Fi,
+Action|Adventure|Animation|Horror,
+Action|Adventure|Animation|Fantasy|Sci-Fi,
+Action|Adventure|Animation|Fantasy|IMAX,
+Action|Adventure|Animation|Fantasy,
+Action|Adventure|Animation|Drama|Fantasy|Sci-Fi,
+Action|Adventure|Animation|Drama|Fantasy,
+Action|Adventure|Animation|Drama,
+Action|Adventure|Animation|Crime|Fantasy,anime
+Action|Adventure|Animation|Comedy|Thriller,
+Action|Adventure|Animation|Comedy|Sci-Fi,
+Action|Adventure|Animation|Comedy|Fantasy|Sci-Fi,
+Action|Adventure|Animation|Comedy|Fantasy|Mystery|Sci-Fi,
+Action|Adventure|Animation|Comedy|Crime|Mystery,
+Action|Adventure|Animation|Comedy,
+Action|Adventure|Animation|Children|Sci-Fi,
+Action|Adventure|Animation|Children|Fantasy|Sci-Fi,
+Action|Adventure|Animation|Children|Fantasy,
+Action|Adventure|Animation|Children|Comedy|Western,
+Action|Adventure|Animation|Children|Comedy|Sci-Fi|IMAX,
+Action|Adventure|Animation|Children|Comedy|Sci-Fi,
+Action|Adventure|Animation|Children|Comedy|Romance,
+Action|Adventure|Animation|Children|Comedy|IMAX,
+Action|Adventure|Animation|Children|Comedy|Fantasy,
+Action|Adventure|Animation|Children|Comedy,
+Action|Adventure|Animation|Children,
+Action|Adventure|Animation,
+Action|Adventure,
+Action,
+(no genres listed),

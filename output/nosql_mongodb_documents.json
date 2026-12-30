@@ -1,0 +1,457 @@
+[
+  {
+    "_id": 1,
+    "title": "Toy Story (1995)",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "userId": 336,
+        "tag": "pixar",
+        "timestamp": 1139045764
+      },
+      {
+        "userId": 474,
+        "tag": "pixar",
+        "timestamp": 1137206825
+      },
+      {
+        "userId": 567,
+        "tag": "fun",
+        "timestamp": 1525286013
+      }
+    ],
+    "rating_stats": {
+      "count": 215,
+      "avg_rating": 3.92
+    }
+  },
+  {
+    "_id": 2,
+    "title": "Jumanji (1995)",
+    "genres": [
+      "Adventure",
+      "Children",
+      "Fantasy"
+    ],
+    "tags": [
+      {
+        "userId": 62,
+        "tag": "fantasy",
+        "timestamp": 1528843929
+      },
+      {
+        "userId": 62,
+        "tag": "magic board game",
+        "timestamp": 1528843932
+      },
+      {
+        "userId": 62,
+        "tag": "Robin Williams",
+        "timestamp": 1528843907
+      },
+      {
+        "userId": 474,
+        "tag": "game",
+        "timestamp": 1137375552
+      }
+    ],
+    "rating_stats": {
+      "count": 110,
+      "avg_rating": 3.43
+    }
+  },
+  {
+    "_id": 3,
+    "title": "Grumpier Old Men (1995)",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "userId": 289,
+        "tag": "moldy",
+        "timestamp": 1143424860
+      },
+      {
+        "userId": 289,
+        "tag": "old",
+        "timestamp": 1143424860
+      }
+    ],
+    "rating_stats": {
+      "count": 52,
+      "avg_rating": 3.26
+    }
+  },
+  {
+    "_id": 4,
+    "title": "Waiting to Exhale (1995)",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 7,
+      "avg_rating": 2.36
+    }
+  },
+  {
+    "_id": 5,
+    "title": "Father of the Bride Part II (1995)",
+    "genres": [
+      "Comedy"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "pregnancy",
+        "timestamp": 1137373903
+      },
+      {
+        "userId": 474,
+        "tag": "remake",
+        "timestamp": 1137373903
+      }
+    ],
+    "rating_stats": {
+      "count": 49,
+      "avg_rating": 3.07
+    }
+  },
+  {
+    "_id": 6,
+    "title": "Heat (1995)",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 102,
+      "avg_rating": 3.95
+    }
+  },
+  {
+    "_id": 7,
+    "title": "Sabrina (1995)",
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "remake",
+        "timestamp": 1137375642
+      }
+    ],
+    "rating_stats": {
+      "count": 54,
+      "avg_rating": 3.19
+    }
+  },
+  {
+    "_id": 8,
+    "title": "Tom and Huck (1995)",
+    "genres": [
+      "Adventure",
+      "Children"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 8,
+      "avg_rating": 2.88
+    }
+  },
+  {
+    "_id": 9,
+    "title": "Sudden Death (1995)",
+    "genres": [
+      "Action"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 16,
+      "avg_rating": 3.12
+    }
+  },
+  {
+    "_id": 10,
+    "title": "GoldenEye (1995)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Thriller"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 132,
+      "avg_rating": 3.5
+    }
+  },
+  {
+    "_id": 11,
+    "title": "American President, The (1995)",
+    "genres": [
+      "Comedy",
+      "Drama",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "politics",
+        "timestamp": 1137374904
+      },
+      {
+        "userId": 474,
+        "tag": "president",
+        "timestamp": 1137374904
+      }
+    ],
+    "rating_stats": {
+      "count": 70,
+      "avg_rating": 3.67
+    }
+  },
+  {
+    "_id": 12,
+    "title": "Dracula: Dead and Loving It (1995)",
+    "genres": [
+      "Comedy",
+      "Horror"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 19,
+      "avg_rating": 2.42
+    }
+  },
+  {
+    "_id": 13,
+    "title": "Balto (1995)",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Children"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 8,
+      "avg_rating": 3.12
+    }
+  },
+  {
+    "_id": 14,
+    "title": "Nixon (1995)",
+    "genres": [
+      "Drama"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "politics",
+        "timestamp": 1137375623
+      },
+      {
+        "userId": 474,
+        "tag": "president",
+        "timestamp": 1137375623
+      }
+    ],
+    "rating_stats": {
+      "count": 18,
+      "avg_rating": 3.83
+    }
+  },
+  {
+    "_id": 15,
+    "title": "Cutthroat Island (1995)",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Romance"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 13,
+      "avg_rating": 3.0
+    }
+  },
+  {
+    "_id": 16,
+    "title": "Casino (1995)",
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "Mafia",
+        "timestamp": 1137181640
+      }
+    ],
+    "rating_stats": {
+      "count": 82,
+      "avg_rating": 3.93
+    }
+  },
+  {
+    "_id": 17,
+    "title": "Sense and Sensibility (1995)",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "Jane Austen",
+        "timestamp": 1137181153
+      }
+    ],
+    "rating_stats": {
+      "count": 67,
+      "avg_rating": 3.78
+    }
+  },
+  {
+    "_id": 18,
+    "title": "Four Rooms (1995)",
+    "genres": [
+      "Comedy"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 20,
+      "avg_rating": 3.7
+    }
+  },
+  {
+    "_id": 19,
+    "title": "Ace Ventura: When Nature Calls (1995)",
+    "genres": [
+      "Comedy"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 88,
+      "avg_rating": 2.73
+    }
+  },
+  {
+    "_id": 20,
+    "title": "Money Train (1995)",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 15,
+      "avg_rating": 2.5
+    }
+  },
+  {
+    "_id": 21,
+    "title": "Get Shorty (1995)",
+    "genres": [
+      "Comedy",
+      "Crime",
+      "Thriller"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "Hollywood",
+        "timestamp": 1137206178
+      }
+    ],
+    "rating_stats": {
+      "count": 89,
+      "avg_rating": 3.49
+    }
+  },
+  {
+    "_id": 22,
+    "title": "Copycat (1995)",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Horror",
+      "Mystery",
+      "Thriller"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "serial killer",
+        "timestamp": 1137375496
+      }
+    ],
+    "rating_stats": {
+      "count": 36,
+      "avg_rating": 3.22
+    }
+  },
+  {
+    "_id": 23,
+    "title": "Assassins (1995)",
+    "genres": [
+      "Action",
+      "Crime",
+      "Thriller"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 16,
+      "avg_rating": 3.12
+    }
+  },
+  {
+    "_id": 24,
+    "title": "Powder (1995)",
+    "genres": [
+      "Drama",
+      "Sci-Fi"
+    ],
+    "tags": [],
+    "rating_stats": {
+      "count": 28,
+      "avg_rating": 3.12
+    }
+  },
+  {
+    "_id": 25,
+    "title": "Leaving Las Vegas (1995)",
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "tags": [
+      {
+        "userId": 474,
+        "tag": "alcoholism",
+        "timestamp": 1138137555
+      }
+    ],
+    "rating_stats": {
+      "count": 76,
+      "avg_rating": 3.62
+    }
+  }
+]
